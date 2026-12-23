@@ -281,3 +281,84 @@ h1.h1i img.hi{width:72px;height:72px;border-radius:50%;flex:none;box-shadow:0 6p
 @media (max-width:520px){h1.h1i{gap:12px}h1.h1i img.hi{width:56px;height:56px}}
 a.tl{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 a.tl img.ti{width:28px;height:28px;border-radius:50%;flex:none}
+
+/* ===== Rebuild (23 Dec 2026): every tool introduced equally, full documentation per tool ===== */
+:root{--c-office:#0E8A7A;--c-zeefa:#2B8A3E;--c-excel:#2747D6;--c-browser:#7048E8;--c-windows:#C2410C}
+/* header: Tools menu and search */
+.tmenu{position:relative}
+.tmenu summary{list-style:none;cursor:pointer;color:var(--barink);padding:9px 14px;border-radius:999px;font-weight:600;font-size:.93rem}
+.tmenu summary::-webkit-details-marker{display:none}
+.tmenu summary:after{content:'\25BE';margin-left:6px;font-size:.8em}
+.tmenu summary:hover,.tmenu[open] summary{background:var(--tint)}
+.tm{position:absolute;right:0;top:calc(100% + 8px);width:min(760px,92vw);display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 22px;
+  padding:18px 20px;border-radius:24px;background:var(--bg);box-shadow:var(--shade2);z-index:9}
+.tm b{display:block;font-size:.78rem;color:var(--soft);margin:4px 0 4px}
+.tm ul{list-style:none;margin:0 0 6px;padding:0}
+.tm li a{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:999px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.93rem}
+.tm li a:hover{background:var(--tint)}
+.tm img.ti{width:28px;height:28px;border-radius:50%;flex:none;background:#fff}
+.tm-all{grid-column:1/-1;justify-self:start;color:var(--link)!important}
+.hsearch input{width:150px;min-height:38px;border:0;border-radius:999px;padding:0 14px;background:var(--tint);color:var(--ink);font:inherit;font-size:.9rem}
+.hsearch input:focus{outline:2px solid var(--link);width:200px}
+@media (max-width:1100px){.hsearch{display:none}}
+@media (max-width:860px){.tmenu summary{padding:12px}.tm{position:static;width:auto;box-shadow:none;background:none;padding:4px 0 8px 8px}}
+/* home */
+.hero-all{grid-template-columns:1.15fr 1fr}
+.hero-icons{display:grid;grid-template-columns:repeat(4,72px);gap:14px;justify-content:center}
+.hero-icons a{display:block;border-radius:50%}
+.hero-icons img.hic{width:72px;height:72px;border-radius:50%;background:#fff;box-shadow:var(--shade);transition:transform .2s}
+.hero-icons a:hover img{transform:translateY(-4px)}
+@media (max-width:860px){.hero-all{grid-template-columns:1fr}.hero-icons{grid-template-columns:repeat(auto-fill,52px);gap:10px;justify-content:start}.hero-icons img.hic{width:52px;height:52px}}
+.finder{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.finder label{font-weight:700}
+.finder input,.sbox input{flex:1 1 260px;min-height:48px;border:0;border-radius:999px;padding:0 20px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);color:var(--ink);font:inherit}
+.finder input:focus,.sbox input:focus{outline:2px solid var(--link)}
+.grp{margin:26px 0 8px}
+.grp h3{font-size:1.25rem;margin:0}
+.grp>.small{margin:4px 0 6px}
+.tlist{list-style:none;margin:0;padding:0}
+.tlist>li{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:18px 4px;border-bottom:1px solid var(--line)}
+.tlist>li:first-child{border-top:1px solid var(--line)}
+.tlist img.ti{width:56px;height:56px;border-radius:50%;background:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--tc) 35%,transparent)}
+.tlist h4{margin:0 0 4px;font:700 1.08rem/1.3 var(--fh)}
+.tlist h4 a{color:var(--ink);text-decoration:none}.tlist h4 a:hover{color:var(--tc)}
+.tlist p{margin:0 0 6px;color:var(--soft)}
+.tlist .who{font-size:.9rem}.tlist .who b{color:var(--ink)}
+.tlinks{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px!important}
+.pill{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--tint);color:var(--link);font-weight:700;font-size:.9rem;text-decoration:none}
+.pill:hover{background:var(--yelbg)}
+.pill.alt{background:linear-gradient(135deg,#6366F1,#0EA5E9);color:#fff}
+@media (max-width:520px){.tlist>li{grid-template-columns:46px 1fr;gap:14px}.tlist img.ti{width:46px;height:46px}}
+/* documentation pages: the tool's contents beside the page */
+.dl{display:grid;grid-template-columns:250px minmax(0,1fr);gap:34px;align-items:start}
+.toc{position:sticky;top:86px;max-height:calc(100vh - 100px);overflow:auto;padding-right:4px}
+.toc summary{cursor:pointer;font-weight:800;font-family:var(--fh);padding:6px 0 10px;list-style:none}
+.toc summary::-webkit-details-marker{display:none}
+.toc ul{list-style:none;margin:0;padding:0}
+.toc>details>ul>li{margin:0 0 10px}
+.toc>details>ul>li>b{display:block;font-size:.76rem;color:var(--soft);margin:0 0 2px;padding-left:12px}
+.toc li li a{display:block;padding:6px 12px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:.92rem;line-height:1.35}
+.toc li li a:hover{background:var(--tint)}
+.toc li li a[aria-current=page]{background:var(--yelbg);color:var(--link);font-weight:700}
+@media (max-width:960px){.dl{grid-template-columns:minmax(0,1fr);gap:6px}.toc{position:static;max-height:none}
+ .toc details{border-bottom:1px solid var(--line);padding-bottom:6px}.toc summary:after{content:' \25BE'}}
+.doc .acts{display:flex;gap:10px;flex-wrap:wrap}
+.doc h3+.cards{margin-top:0}
+/* search */
+.sbox{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0 18px}
+.sbox label{flex:1 0 100%;font-weight:700}
+.results{list-style:none;padding:0;margin:0}
+.results li{border-bottom:1px solid var(--line);padding:14px 4px}
+.results a{font-weight:700;font-size:1.05rem}
+.results small{display:block;color:var(--soft);font-weight:600;margin:2px 0}
+.results p{margin:2px 0 0;color:var(--soft)}
+.finder-hide{display:none}
+h1.h1i{flex-wrap:nowrap}
+@media (max-width:520px){h1.h1i{font-size:1.7rem}}
+
+/* sponsor card (one per page, calm spot) */
+.sponsor{max-width:820px;margin:30px 0 6px}
+.dl~.sponsor{margin-left:284px}
+@media (max-width:960px){.dl~.sponsor{margin-left:0}}
+.pk-promo{margin:8px 4px 0;font-size:.85rem;color:var(--soft)}
+@media print{.sponsor,.tmenu,.hsearch,.toc{display:none!important}}

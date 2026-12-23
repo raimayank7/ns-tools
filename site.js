@@ -15,7 +15,7 @@
       if (e.key === 'Escape' && nav.classList.contains('open')) { nav.classList.remove('open'); mb.setAttribute('aria-expanded', 'false'); mb.focus(); }
     });
   }
-  // One sponsor card on guide, how-to and help pages (never on legal pages).
+  // One sponsor card on tool, guide and how-to pages and on the home page after the tool list (never on legal or contact pages).
   var slot = document.querySelector('[data-sponsor]');
   if (slot) {
     var india = false;
@@ -23,6 +23,8 @@
     fetch('https://share.groupchaton.com/promos.json').then(function (r) { return r.json(); }).then(function (d) {
       var list = (d.promos || d).filter(function (p) {
         if (p.own && p.family !== 'designs') return false;
+        if (p.family && p.family !== 'designs') return false;
+        if (/billing|accounting|invoic|gst software|tally|vyapar|khatabook|mybillbook|zoho books|busy software/i.test((p.title || '') + ' ' + (p.line || '') + ' ' + p.href)) return false;
         if (p.india && !india) return false;
         return p.href && p.imgs && p.imgs.length;
       });
@@ -33,8 +35,7 @@
       a.className = 'pk'; a.href = p.href; a.target = '_blank';
       a.rel = own ? 'noopener' : 'sponsored noopener';
       var img = document.createElement('img');
-      img.src = p.imgs[Math.floor(Math.random() * p.imgs.length)]; img.alt = ''; img.loading = 'lazy';
-      img.onerror = function () { img.remove(); };
+      img.src = p.imgs[Math.floor(Math.random() * p.imgs.length)]; img.alt = '';
       var t = document.createElement('div');
       var em = document.createElement('em'); em.textContent = own ? (p.tag || 'From Nivesh Sahayak') : 'Sponsored';
       var b = document.createElement('b'); b.textContent = p.title;
@@ -42,7 +43,57 @@
       var u = document.createElement('u'); u.textContent = (p.cta || 'Learn more') + ' \u2192';
       t.appendChild(em); t.appendChild(b); t.appendChild(s); t.appendChild(u);
       a.appendChild(img); a.appendChild(t);
-      slot.appendChild(a); slot.hidden = false;
+      img.onerror = function () { slot.hidden = true; slot.textContent = ''; };
+      img.onload = function () { slot.hidden = false; };
+      var pr = document.createElement('p'); pr.className = 'pk-promo';
+      pr.innerHTML = 'Want your business on this card? <a href="https://promo.niveshsahayak.in/" target="_blank" rel="noopener">Promote it here</a>';
+      slot.appendChild(a); slot.appendChild(pr);
+    }).catch(function () {});
+  }
+  // the tool's contents list starts closed on phones (the page comes first)
+  var toc = document.querySelector('.toc details');
+  if (toc && window.matchMedia('(max-width:960px)').matches) toc.open = false;
+  // Tools menu: close when clicking elsewhere or pressing Escape
+  var tm = document.querySelector('.tmenu');
+  if (tm) {
+    document.addEventListener('click', function (e) { if (tm.open && !tm.contains(e.target)) tm.open = false; });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && tm.open) { tm.open = false; tm.querySelector('summary').focus(); } });
+  }
+  function words(q) { return q.toLowerCase().split(/[^a-z0-9\u0900-\u0d7f]+/).filter(function (w) { return w.length > 1; }); }
+  // "Which tool do I need?": hide rows that do not match what is typed
+  var fq = document.querySelector('[data-finder]');
+  if (fq) {
+    var rows = fq.closest('section').querySelectorAll('tbody tr'), none = document.querySelector('[data-finder-none]');
+    fq.addEventListener('input', function () {
+      var w = words(fq.value), shown = 0;
+      rows.forEach(function (r) {
+        var t = r.textContent.toLowerCase(), ok = w.every(function (x) { return t.indexOf(x) >= 0 || t.indexOf(x.replace(/s$/, '')) >= 0; });
+        r.classList.toggle('finder-hide', !ok); if (ok) shown++;
+      });
+      if (none) none.hidden = shown > 0;
+    });
+  }
+  // search page: every tool page, guide and how-to (search.json made by build.py)
+  var res = document.querySelector('[data-results]');
+  if (res) {
+    var q = new URLSearchParams(location.search).get('q') || '', box = document.getElementById('sq');
+    if (box) box.value = q;
+    var w = words(q);
+    if (w.length) fetch('/search.json').then(function (r) { return r.json(); }).then(function (idx) {
+      var hits = idx.map(function (p) {
+        var t = p.t.toLowerCase(), d = p.d.toLowerCase(), x = p.x.toLowerCase(), k = p.k.toLowerCase(), sc = 0;
+        for (var i = 0; i < w.length; i++) {
+          var v = w[i], s = (t.indexOf(v) >= 0 ? 6 : 0) + (k.indexOf(v) >= 0 ? 3 : 0) + (d.indexOf(v) >= 0 ? 3 : 0) + (x.indexOf(v) >= 0 ? 1 : 0);
+          if (!s) return null; sc += s;
+        }
+        return { p: p, s: sc };
+      }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).slice(0, 40);
+      hits.forEach(function (h) {
+        var li = document.createElement('li'), a = document.createElement('a'), sm = document.createElement('small'), pp = document.createElement('p');
+        a.href = h.p.u; a.textContent = h.p.t; sm.textContent = h.p.k || 'Nivesh Sahayak Tools'; pp.textContent = h.p.d.replace(/^[^:]+: /, '');
+        li.appendChild(a); li.appendChild(sm); li.appendChild(pp); res.appendChild(li);
+      });
+      var n = document.querySelector('[data-none]'); if (n) n.hidden = hits.length > 0;
     }).catch(function () {});
   }
 })();
