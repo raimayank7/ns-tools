@@ -503,3 +503,5 @@ h2.cnt span[data-cat-name]{background:none;box-shadow:none;padding:0;margin:0;fo
 .hcontact{margin-top:22px;padding:22px;border-radius:24px;background:var(--bluebg)}.hcontact h2{margin-top:0}.hcontact h2:before{display:none!important}
 .hcontact .acts{display:flex;gap:10px;flex-wrap:wrap}
 @media (max-width:520px){.hcard ul{margin-left:0}}
+.get img.wa,.btn img.wa{background:none!important;border-radius:0!important}
+.get svg.wa,.btn svg.wa{width:20px;height:20px;flex:none;fill:currentColor}
