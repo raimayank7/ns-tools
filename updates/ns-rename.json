@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "date": "23 Dec 2026",
+  "notes": [
+    "After a rename your rules stay, and the list of files is cleared, so the same files are never renamed twice by mistake. Press Reload (F5) to see them again.",
+    "Saved rule sets: type a name under the rules (for example Bills) and press Save. Next time pick it from the list.",
+    "Order of files: number the files by name, by date modified (oldest or newest first) or by the date a photo was taken. A Date column shows that date.",
+    "Undo a rename: pick any of the last 20 renames from a list, not only the last one.",
+    "New button Add files: choose some files instead of a whole folder. Files you drag in are added to the list; Clear list empties it.",
+    "If a file is open in another program (for example Excel or a PDF reader) you are told before renaming, and the message says why a file was not renamed.",
+    "Tick or untick many files at once: select them and press Space, or click the Rename heading for all.",
+    "New keys: Ctrl+Enter rename, Ctrl+Z undo, Ctrl+S save rules, Ctrl+F go to Find, Ctrl+Shift+O add files."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-rename-v1.1.0/NS-Rename-Setup.exe"
+}

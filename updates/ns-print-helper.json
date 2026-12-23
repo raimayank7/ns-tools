@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "date": "23 Dec 2026",
+  "notes": [
+    "Preferences: open the printer's own settings (paper size, colour, two-sided).",
+    "Add a printer: opens Windows' printer settings to add one.",
+    "The waiting print jobs refresh by themselves every few seconds.",
+    "Report a problem: send it to Nivesh Sahayak on WhatsApp or by e-mail, from the link at the bottom of the window.",
+    "What's new: this window, which also opens once after every update.",
+    "Fits smaller screens and larger Windows text sizes; a one-click Setup.",
+    "A new icon built on the Nivesh Sahayak emblem.",
+    "Sponsor cards: one small card at the bottom of the window keeps this tool free. Right-click it to hide the cards; About has the same switch."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-print-helper-v1.1.0/NS-Print-Helper-Setup.exe"
+}

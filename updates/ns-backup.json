@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "date": "23 Dec 2026",
+  "notes": [
+    "New: Every week on a day you choose. If the PC was off that day, the backup is made the next time NS Backup runs that week.",
+    "New: a reminder near the clock when a job has had no good backup for a number of days you choose (Remind me after, in Change). The job line in the list turns orange too.",
+    "New: Check it, in the Backups and restore window. It compares a backup with your folders as they are now and tells you plainly if files are missing or damaged in the backup.",
+    "New: Details opens a record of the last backup of a job: when, how many files, and which files could not be copied.",
+    "New: Start with Windows tick in the window and in the tray menu. A warning line shows when a job backs up by itself but NS Backup would not start with Windows.",
+    "Clearer messages when the USB drive is pulled out or gets full during a backup. It stops at once instead of trying every file, and a copy left half-done on a full drive is removed to free the room.",
+    "The window never freezes, even for very big folders: the files are now counted in the background.",
+    "Keys: F5 backs up the picked job, Ctrl+R opens Backups and restore, Ctrl+L opens Details, Delete deletes a job, Enter saves in the job window."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-backup-v1.1.0/NS-Backup-Setup.exe"
+}

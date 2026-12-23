@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "date": "23 Dec 2026",
+  "notes": [
+    "Each eye rest and break reminder now shows a short, simple exercise to try (eyes, neck, shoulders, wrists, back). During a break it changes every minute.",
+    "Last 7 days now shows your total screen time and your average per day.",
+    "Reminders wait during video calls: while Teams, Zoom, Meet or WhatsApp uses your microphone or camera, nothing pops up. You can turn this off.",
+    "The tray icon tells you when reminders are paused, until what time, and when they are waiting for a call or a presentation.",
+    "Start with Windows: a tick in the window and in the tray menu.",
+    "Tray menu: What's new and Report a problem. Report a problem sends a short note to Nivesh Sahayak on WhatsApp or by e-mail (you press Send).",
+    "Keys: Ctrl+B takes a break, Ctrl+P pauses or resumes, Ctrl+T shows a sample. Boxes for a reminder you switched off are greyed out.",
+    "The window no longer reads the last 7 days from disk every second, and one bad moment can never stop the counting."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-break-v1.1.0/NS-Break-Setup.exe"
+}

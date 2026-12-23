@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "date": "23 Dec 2026",
+  "notes": [
+    "Pin your most used saved texts to the top (right-click › Pin to the top, or Ctrl+P). Pinned ones also come first in the tray menu.",
+    "New Settings window: how many copied texts to keep, remove copied texts older than a number of days, keep the list after a restart, and Start with Windows.",
+    "The full text of the picked line now shows in a box under the list, so you can check a long address or account number before you paste it.",
+    "Ctrl+C copies the picked text without pasting it. After Ctrl+Shift+V the main button says Paste.",
+    "Safer paste: if the program you came from has closed, NS Clip only copies the text and tells you, instead of pasting somewhere else.",
+    "The tray menu now has What's new, Report a problem, Settings and a Start with Windows tick.",
+    "Copied times show as Today, Yesterday or the full date. Esc first clears the search box, then hides the window.",
+    "Fixed: the first-time tray tip could be lost after closing the window."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-clip-v1.1.0/NS-Clip-Setup.exe"
+}
