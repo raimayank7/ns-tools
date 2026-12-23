@@ -46,7 +46,7 @@
       img.onerror = function () { slot.hidden = true; slot.textContent = ''; };
       img.onload = function () { slot.hidden = false; };
       var pr = document.createElement('p'); pr.className = 'pk-promo';
-      pr.innerHTML = 'Want your business on this card? <a href="https://promo.niveshsahayak.in/" target="_blank" rel="noopener">Promote it here</a>';
+      pr.innerHTML = 'Want your business on this card? <a href="https://promo.niveshsahayak.in/" target="_blank" rel="noopener">Promote your business</a>';
       slot.appendChild(a); slot.appendChild(pr);
     }).catch(function () {});
   }
