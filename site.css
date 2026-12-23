@@ -260,3 +260,13 @@ kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;backg
 .band{padding-top:18px}
 @media (max-width:520px){.tools a{grid-template-columns:46px 1fr;column-gap:14px}.tools img,.tools .ti{width:46px;height:46px}.cards a{grid-template-columns:1fr 32px}.cards a:after{width:32px;height:32px}}
 .k-home .band .tbl,.tbl{background:none;border:0;border-radius:0;backdrop-filter:none;-webkit-backdrop-filter:none}
+
+/* Logo like the NSBiz logo (owner, 24 Dec 2026): NS emblem, "NS" in Cinzel Decorative, gold "TOOLS" pill */
+.brand .wm{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:6px;row-gap:1px}
+.brand .wm small{grid-column:1/-1}
+.brand .wm-ns{font:900 1.32rem/1 "Cinzel Decorative",Georgia,serif;letter-spacing:.02em;color:#0E746A}
+:root[data-theme=dark] .brand .wm-ns,.ft .brand .wm-ns{color:#3CC7B4}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .brand .wm-ns{color:#3CC7B4}}
+.brand .wm-pill{font:900 .86rem/1 "Cinzel Decorative",Georgia,serif;text-transform:uppercase;letter-spacing:.04em;color:#fff;
+  background:linear-gradient(170deg,#E9BC52,#B47F23);border-radius:999px;padding:.32em .62em .36em;box-shadow:0 3px 10px rgba(142,100,25,.35);font-stretch:normal}
+@media (max-width:380px){.brand .wm-ns{font-size:1.12rem}.brand .wm-pill{font-size:.76rem}}

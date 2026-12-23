@@ -1,0 +1,6 @@
+{
+  "version": "2.11.0",
+  "date": "2026-12-23",
+  "notes": "Help (F1) on every window. Report a problem by WhatsApp or e-mail (you press Send). Check for new version. New NS-IT logo. One sponsor card in the Issues and Registers windows (can be turned off). Fixes: New Issue could stop opening after an already logged screenshot; two register reports failed with one line or none; Join button crash.",
+  "download": "https://github.com/raimayank7/ns-tools/releases/download/v2.11.0/NS-IT-Setup.zip"
+}
