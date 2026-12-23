@@ -1,6 +1,6 @@
 {
-  "version": "2.11.0",
+  "version": "2.11.1",
   "date": "2026-12-23",
-  "notes": "Help (F1) on every window. Report a problem by WhatsApp or e-mail (you press Send). Check for new version. New NS-IT logo. One sponsor card in the Issues and Registers windows (can be turned off). Fixes: New Issue could stop opening after an already logged screenshot; two register reports failed with one line or none; Join button crash.",
-  "download": "https://github.com/raimayank7/ns-tools/releases/download/v2.11.0/NS-IT-Setup.zip"
+  "notes": "The taskbar button shows the NS-IT icon (NS emblem with IT), not the PowerShell icon, at every screen scaling. Pin to taskbar now pins NS-IT. Also includes everything from 2.11.0: Help (F1) on every window, Report a problem, version check, new logo.",
+  "download": "https://github.com/raimayank7/ns-tools/releases/download/v2.11.1/NS-IT-Setup.zip"
 }
