@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZEEFA Daily Report Maker: dispatch and arrival report | ZEEFA tools</title>
+<meta name="description" content="Make the daily dispatch and arrival report from the bills in ZEEFA, one locked Excel sheet per day, in your own report layout. Set up for your business.">
+<link rel="canonical" href="https://tools.niveshsahayak.in/zeefa-tools/daily-report-maker/">
+
+<meta name="theme-color" content="#0B3F3B">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nivesh Sahayak Tools">
+<meta property="og:title" content="ZEEFA Daily Report Maker"><meta property="og:description" content="Make the daily dispatch and arrival report from the bills in ZEEFA, one locked Excel sheet per day, in your own report layout. Set up for your business.">
+<meta property="og:url" content="https://tools.niveshsahayak.in/zeefa-tools/daily-report-maker/"><meta property="og:image" content="https://tools.niveshsahayak.in/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/icon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/site.css?v=6e8fb7c0">
+<script>(function(){try{var t=localStorage.getItem('nsit-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://tools.niveshsahayak.in/zeefa-tools/daily-report-maker/", "url": "https://tools.niveshsahayak.in/zeefa-tools/daily-report-maker/", "name": "ZEEFA Daily Report Maker", "description": "Make the daily dispatch and arrival report from the bills in ZEEFA, one locked Excel sheet per day, in your own report layout. Set up for your business.", "inLanguage": "en", "dateModified": "2026-12-23", "isPartOf": {"@id": "https://tools.niveshsahayak.in/#site"}, "publisher": {"@id": "https://tools.niveshsahayak.in/#org"}}, {"@type": "WebSite", "@id": "https://tools.niveshsahayak.in/#site", "url": "https://tools.niveshsahayak.in/", "name": "Nivesh Sahayak Tools", "publisher": {"@id": "https://tools.niveshsahayak.in/#org"}}, {"@type": "Organization", "@id": "https://tools.niveshsahayak.in/#org", "name": "Nivesh Sahayak", "url": "https://www.niveshsahayak.in/", "logo": "https://tools.niveshsahayak.in/img/icon-512.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://tools.niveshsahayak.in/"}, {"@type": "ListItem", "position": 2, "name": "ZEEFA tools", "item": "https://tools.niveshsahayak.in/zeefa-tools/"}, {"@type": "ListItem", "position": 3, "name": "ZEEFA Daily Report Maker", "item": "https://tools.niveshsahayak.in/zeefa-tools/daily-report-maker/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can it read ZEEFA from another computer?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. ZEEFA's data folder may be on this computer, a mapped drive or a shared folder on another office computer. The report only reads it."}}, {"@type": "Question", "name": "I have two companies in ZEEFA. Can it make both reports?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose a year file of each company once; then pick the company in the list. Each company keeps its own report file, so their day sheets never mix."}}, {"@type": "Question", "name": "What if I type something on a finished sheet?", "acceptedAnswer": {"@type": "Answer", "text": "You can fill cells that are left open, such as a missing quantity. Making that day again replaces the sheet from ZEEFA, so it asks for the lock password first."}}]}]}</script>
+</head>
+<body class="k-about">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><div class="wrap hd-in">
+<a class="brand" href="/" aria-label="Nivesh Sahayak Tools home"><span class="mk"><img class="mk-l" src="/img/ns-mark-light.webp" alt="" width="68" height="48"><img class="mk-d" src="/img/ns-mark-dark.webp" alt="" width="68" height="48"></span><span><b>NS Tools</b><small>by Nivesh Sahayak</small></span></a>
+<nav class="nav" aria-label="Main"><a href="/">All tools</a><a href="/ns-it/">NS-IT</a><a href="/zeefa-tools/">ZEEFA tools</a><a href="/payment-toolkit/">Payment Toolkit</a><a href="/contact/">Contact</a></nav>
+<button class="theme" type="button" aria-label="Switch light or dark look" data-theme-btn><span aria-hidden="true"></span></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" data-menu><span aria-hidden="true"></span></button>
+</div></header>
+<nav class="subnav" aria-label="ZEEFA tools"><div class="wrap"><a href="/zeefa-tools/">ZEEFA tools</a><a href="/zeefa-tools/purchase-import/">Purchase import</a><a href="/zeefa-tools/gstr-2b-check/">GSTR-2B check</a><a href="/zeefa-tools/daily-report-maker/" aria-current="page">Daily report</a><a href="/zeefa-tools/install-and-key/">Install and key</a></div></nav>
+<main id="main" class="wrap main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Tools</a> <span aria-hidden="true">&rsaquo;</span> <a href="/zeefa-tools/">ZEEFA tools</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">ZEEFA Daily Report Maker</span></nav>
+
+<article class="doc">
+<h1>ZEEFA Daily Report Maker</h1>
+
+<p class="lead">The day's report of goods sent and received, made from ZEEFA with one button.</p>
+
+<p>The ZEEFA Daily Report Maker makes the day's report of goods sent out and goods received from the bills already saved in ZEEFA. You pick the day, press one button, and a sheet for that day appears in its own Excel file, laid out the way your office already writes the report.</p>
+<h2>What goes on the report</h2>
+<ul>
+<li><b>Dispatch:</b> the sales bills of the day, grouped into the parts your report uses (for example by product group), with party, destination, vehicle, item, quantity, value, GST and total. Cancelled bills are left out.</li>
+<li><b>Job work out:</b> goods sent out for job work that day, with the weight or pieces ZEEFA has.</li>
+<li><b>Arrival:</b> purchase bills typed into ZEEFA that day. ZEEFA records the time each bill is saved, so a supplier's bill dated earlier but entered today still appears on today's report.</li>
+<li><b>Sale and purchase notes:</b> credit and debit notes of the day, as minus or plus amounts, with the bill they belong to.</li>
+</ul>
+
+<h2>How it works each day</h2>
+<ol class="steps">
+<li>Open the daily report. The first time, choose any year file of your company in ZEEFA's data folder; the right year is then taken from the dates by itself.</li>
+<li>Pick the day. For several days at once set the last day too (up to three months); days with nothing in ZEEFA, such as Sundays, are skipped.</li>
+<li>Press <b>Show bills</b> to see what will go on the sheet. ZEEFA is only read, never changed.</li>
+<li>Press <b>Make the day sheet(s)</b>. A sheet named after the day (for example 05.12.2026) is added to the report file, newest first.</li>
+</ol>
+
+<h2>Safe and locked</h2>
+<ul>
+<li>Your own report workbook is never opened or changed: the tool writes to its own Excel file.</li>
+<li>Finished day sheets are locked with a password you choose. Making a day again, or a back date, asks for that password every time.</li>
+<li>Each time you show bills, the days you made earlier are checked against ZEEFA. A bill changed, deleted or added later is listed, so you can mark it on the sheet or make that day again.</li>
+<li>A history of every sheet made, made again or marked is kept inside the report file.</li>
+</ul>
+
+<h2>Set up for your business</h2>
+<p>Every office writes its daily report a little differently: which parts it has, which items go where, how parties and places are spelled. So we set the Daily Report Maker up for your company: we look at a few of your own finished reports and teach it your layout and your rules. After that it runs by itself every day.</p>
+<p><a class="btn pri" href="https://wa.me/918054009300?text=Hello%20Nivesh%20Sahayak%2C%20I%20would%20like%20the%20ZEEFA%20Daily%20Report%20Maker%20for%20my%20business.">Ask for the Daily Report Maker on WhatsApp</a></p>
+<p>It runs inside ZEEFA tools (or on its own), on Windows 10 or 11 with Microsoft Excel, and needs the free key for each computer like the other <a href="/zeefa-tools/">ZEEFA tools</a>.</p>
+<p class="note"><b>Independent tool.</b> ZEEFA tools are made by Nivesh Sahayak to work with the ZEEFA accounting software. They are not made by, sold by or linked to the makers of ZEEFA. ZEEFA is the name of its owners' software.</p>
+<section class="faq"><h2>Questions and answers</h2><details><summary>Can it read ZEEFA from another computer?</summary><div>Yes. ZEEFA's data folder may be on this computer, a mapped drive or a shared folder on another office computer. The report only reads it.</div></details><details><summary>I have two companies in ZEEFA. Can it make both reports?</summary><div>Yes. Choose a year file of each company once; then pick the company in the list. Each company keeps its own report file, so their day sheets never mix.</div></details><details><summary>What if I type something on a finished sheet?</summary><div>You can fill cells that are left open, such as a missing quantity. Making that day again replaces the sheet from ZEEFA, so it asks for the lock password first.</div></details></section>
+</article>
+
+<aside class="related"><h2>More about ZEEFA tools</h2><ul class="cards"><li><a href="/zeefa-tools/"><b>ZEEFA tools</b><span>ZEEFA tools bring purchase bills, cash entries, journals and notes from Excel into ZEEFA, check GSTR-2B and make the daily report. Free, with undo.</span></a></li><li><a href="/zeefa-tools/purchase-import/"><b>ZEEFA Purchase Import</b><span>How ZEEFA Purchase Import works: type purchase bills in Excel with ZEEFA&#x27;s own names, check every row, import in one go and undo if needed.</span></a></li><li><a href="/zeefa-tools/gstr-2b-check/"><b>GSTR-2B check</b><span>Compare the month&#x27;s GSTR-2B with the purchase book in ZEEFA: bills not in ZEEFA, amounts that differ, new suppliers, and a ready file of missing bills.</span></a></li><li><a href="/zeefa-tools/install-and-key/"><b>Install ZEEFA tools and get the key</b><span>Install ZEEFA tools, ask for the free key for your computer on WhatsApp, connect to ZEEFA&#x27;s database the first time, and set an optional PIN lock.</span></a></li></ul></aside>
+</main>
+<footer class="ft">
+<div class="wrap ft-top">
+<div class="ft-brand"><a class="brand" href="/"><span class="mk"><img class="mk-l" src="/img/ns-mark-light.webp" alt="" width="68" height="48"><img class="mk-d" src="/img/ns-mark-dark.webp" alt="" width="68" height="48"></span><span><b>Nivesh Sahayak Tools</b><small>Free tools for small businesses</small></span></a>
+<p>Windows programs and Excel toolkits for offices and small businesses in India. Free to use, and your data stays on your own computer.</p>
+<p class="free"><b>Free forever.</b> Every Nivesh Sahayak tool is free to use, and always will be. <a class="sup" href="https://sponsor.niveshsahayak.in/">Support us</a></p></div>
+<div><h2>Tools</h2><ul><li><a href="/ns-it/">NS-IT issue tracker</a></li><li><a href="/zeefa-tools/purchase-import/">ZEEFA Purchase Import</a></li><li><a href="/zeefa-tools/daily-report-maker/">ZEEFA Daily Report Maker</a></li><li><a href="/zeefa-tools/">ZEEFA tools</a></li><li><a href="/payment-toolkit/">Payment Toolkit (Cheque Back Print)</a></li></ul></div>
+<div><h2>NS-IT</h2><ul><li><a href="/ns-it/download/">Download</a></li><li><a href="/ns-it/guides/">Guides</a></li><li><a href="/ns-it/how-to/">How to</a></li><li><a href="/ns-it/help/">Help articles</a></li><li><a href="/ns-it/help/faq/">Questions and answers</a></li></ul></div>
+<div><h2>Nivesh Sahayak</h2><ul><li><a href="https://www.niveshsahayak.in/">Nivesh Sahayak</a></li><li><a href="https://app.niveshsahayak.in/">NSBiz App</a></li><li><a href="https://deskorg.niveshsahayak.in/">DeskOrg</a></li><li><a href="https://designs.niveshsahayak.in/">Website designs</a></li><li><a href="https://sponsor.niveshsahayak.in/">Support us</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms-of-use/">Terms of use</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/licences/">Open-source licences</a></li></ul></div>
+</div>
+<div class="wrap ft-bot"><p>&copy; 2026 Nivesh Sahayak. All rights reserved. Our tools are independent: they are not made by or linked to Microsoft, the makers of ZEEFA, or any bank.</p>
+<p class="credit"><span data-ns-credit>Designed &amp; Developed by: <a href="https://www.niveshsahayak.in/">Nivesh Sahayak</a></span></p></div>
+</footer>
+<script src="/site.js?v=6e8fb7c0" defer></script>
+<script src="https://assets.niveshsahayak.in/assets/credit.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "489c5d5c177c4e4886cd9419c1867b06"}'></script>
+</body>
+</html>

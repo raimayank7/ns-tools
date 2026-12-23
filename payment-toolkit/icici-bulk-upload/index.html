@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make the ICICI bulk upload file | Payment Toolkit</title>
+<meta name="description" content="Build the ICICI corporate banking bulk upload file from your vendor list, with every row checked first and problem rows kept apart.">
+<link rel="canonical" href="https://tools.niveshsahayak.in/payment-toolkit/icici-bulk-upload/">
+
+<meta name="theme-color" content="#0B3F3B">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nivesh Sahayak Tools">
+<meta property="og:title" content="ICICI bulk upload file"><meta property="og:description" content="Build the ICICI corporate banking bulk upload file from your vendor list, with every row checked first and problem rows kept apart.">
+<meta property="og:url" content="https://tools.niveshsahayak.in/payment-toolkit/icici-bulk-upload/"><meta property="og:image" content="https://tools.niveshsahayak.in/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/icon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/site.css?v=6e8fb7c0">
+<script>(function(){try{var t=localStorage.getItem('nsit-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://tools.niveshsahayak.in/payment-toolkit/icici-bulk-upload/", "url": "https://tools.niveshsahayak.in/payment-toolkit/icici-bulk-upload/", "name": "ICICI bulk upload file", "description": "Build the ICICI corporate banking bulk upload file from your vendor list, with every row checked first and problem rows kept apart.", "inLanguage": "en", "dateModified": "2026-12-23", "isPartOf": {"@id": "https://tools.niveshsahayak.in/#site"}, "publisher": {"@id": "https://tools.niveshsahayak.in/#org"}}, {"@type": "WebSite", "@id": "https://tools.niveshsahayak.in/#site", "url": "https://tools.niveshsahayak.in/", "name": "Nivesh Sahayak Tools", "publisher": {"@id": "https://tools.niveshsahayak.in/#org"}}, {"@type": "Organization", "@id": "https://tools.niveshsahayak.in/#org", "name": "Nivesh Sahayak", "url": "https://www.niveshsahayak.in/", "logo": "https://tools.niveshsahayak.in/img/icon-512.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://tools.niveshsahayak.in/"}, {"@type": "ListItem", "position": 2, "name": "Payment Toolkit", "item": "https://tools.niveshsahayak.in/payment-toolkit/"}, {"@type": "ListItem", "position": 3, "name": "ICICI bulk upload file", "item": "https://tools.niveshsahayak.in/payment-toolkit/icici-bulk-upload/"}]}]}</script>
+</head>
+<body class="k-about">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><div class="wrap hd-in">
+<a class="brand" href="/" aria-label="Nivesh Sahayak Tools home"><span class="mk"><img class="mk-l" src="/img/ns-mark-light.webp" alt="" width="68" height="48"><img class="mk-d" src="/img/ns-mark-dark.webp" alt="" width="68" height="48"></span><span><b>NS Tools</b><small>by Nivesh Sahayak</small></span></a>
+<nav class="nav" aria-label="Main"><a href="/">All tools</a><a href="/ns-it/">NS-IT</a><a href="/zeefa-tools/">ZEEFA tools</a><a href="/payment-toolkit/">Payment Toolkit</a><a href="/contact/">Contact</a></nav>
+<button class="theme" type="button" aria-label="Switch light or dark look" data-theme-btn><span aria-hidden="true"></span></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" data-menu><span aria-hidden="true"></span></button>
+</div></header>
+<nav class="subnav" aria-label="Payment Toolkit"><div class="wrap"><a href="/payment-toolkit/">Payment Toolkit</a><a href="/payment-toolkit/vendors-and-ifsc/">Vendors</a><a href="/payment-toolkit/print-cheque-back/">Cheque back</a><a href="/payment-toolkit/print-cheque-front/">Cheque front</a><a href="/payment-toolkit/neft-letter/">NEFT letter</a><a href="/payment-toolkit/icici-bulk-upload/" aria-current="page">ICICI upload</a></div></nav>
+<main id="main" class="wrap main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Tools</a> <span aria-hidden="true">&rsaquo;</span> <a href="/payment-toolkit/">Payment Toolkit</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">ICICI bulk upload file</span></nav>
+
+<article class="doc">
+<h1>ICICI bulk upload file</h1>
+
+<p class="lead">Many vendor payments in one file, checked before it is made.</p>
+
+<p>Businesses that pay vendors through ICICI Bank's corporate internet banking can upload one file with many payments. The ICICI Bulk Upload sheet builds that file from your vendor list and checks every row against the bank's rules before the file is made.</p>
+<figure><img src="/img/pt-payment.webp" width="1400" height="234" alt="The ICICI Bulk Upload sheet with vendor names, amounts and a CHECK column" loading="lazy"><figcaption>ICICI Bulk Upload (sample data). The status at the top right counts ready rows.</figcaption></figure>
+<h2>Make the upload file</h2>
+<ol class="steps">
+<li>On Home click <b>ICICI Bulk Upload</b> (the Payment sheet).</li>
+<li>At the top, pick the company in <b>Select Company</b>. The debit account fills itself.</li>
+<li>For each payment click <b>Find vendor</b> (or pick the name in the vendor column) and type the amount.</li>
+<li>The <b>CHECK</b> column shows what is wrong in any row. Fix those rows.</li>
+<li>Click <b>Create ICICI upload file</b>. The message says how many rows are OK and how many need fixing.</li>
+<li>Log in to ICICI corporate banking and upload the file the way your bank showed you.</li>
+</ol>
+<h2>Where the files go</h2>
+<ul>
+<li><b>PaymentUpload &rsaquo; Successful:</b> the file to upload. You do not need to open it.</li>
+<li><b>PaymentUpload &rsaquo; Unsuccessful:</b> rows with problems, kept apart so they are never uploaded by mistake.</li>
+<li><b>PaymentUpload &rsaquo; Log:</b> a record of each run.</li>
+</ul>
+<p>These folders are made next to the workbook, so keep the workbook in a folder of its own. The debit account for ICICI is typed once on My Details.</p>
+<p><a class="btn pri" href="https://wa.me/918054009300?text=Hello%20Nivesh%20Sahayak%2C%20I%20would%20like%20the%20Payment%20Toolkit%20(Cheque%20Back%20Print).">Ask for the Payment Toolkit on WhatsApp</a></p>
+<p class="note"><b>Independent tool.</b> The Payment Toolkit is made by Nivesh Sahayak. It is not made by or linked to any bank. Bank names are used only to say which cheque layouts and upload files it prepares. Always check what you print or upload before you send it.</p>
+
+</article>
+
+<aside class="related"><h2>More about Payment Toolkit</h2><ul class="cards"><li><a href="/payment-toolkit/"><b>Payment Toolkit (Cheque Back Print)</b><span>An Excel toolkit that prints bank details on cheques, prints the cheque front, writes NEFT letters and makes the ICICI bulk upload file from checked vendors.</span></a></li><li><a href="/payment-toolkit/vendors-and-ifsc/"><b>Vendors, your accounts and IFSC codes</b><span>Set up your companies and accounts once, add vendors with checked IFSC codes, use the live IFSC lookup and the keyboard shortcuts of the Payment Toolkit.</span></a></li><li><a href="/payment-toolkit/print-cheque-back/"><b>Print a cheque back</b><span>Print the payee&#x27;s bank name, account number, IFSC and amount in words on the back of a cheque from your vendor list, with a ready check first.</span></a></li><li><a href="/payment-toolkit/print-cheque-front/"><b>Print a cheque front</b><span>Print the date, payee, amount in words and figures and A/C Payee crossing on a cheque, and set the positions for your bank with a test print.</span></a></li><li><a href="/payment-toolkit/neft-letter/"><b>NEFT letter to the bank</b><span>Make the NEFT letter to your bank for several payees against one cheque, with account numbers, IFSC, branches, the total and the amount in words.</span></a></li></ul></aside>
+</main>
+<footer class="ft">
+<div class="wrap ft-top">
+<div class="ft-brand"><a class="brand" href="/"><span class="mk"><img class="mk-l" src="/img/ns-mark-light.webp" alt="" width="68" height="48"><img class="mk-d" src="/img/ns-mark-dark.webp" alt="" width="68" height="48"></span><span><b>Nivesh Sahayak Tools</b><small>Free tools for small businesses</small></span></a>
+<p>Windows programs and Excel toolkits for offices and small businesses in India. Free to use, and your data stays on your own computer.</p>
+<p class="free"><b>Free forever.</b> Every Nivesh Sahayak tool is free to use, and always will be. <a class="sup" href="https://sponsor.niveshsahayak.in/">Support us</a></p></div>
+<div><h2>Tools</h2><ul><li><a href="/ns-it/">NS-IT issue tracker</a></li><li><a href="/zeefa-tools/purchase-import/">ZEEFA Purchase Import</a></li><li><a href="/zeefa-tools/daily-report-maker/">ZEEFA Daily Report Maker</a></li><li><a href="/zeefa-tools/">ZEEFA tools</a></li><li><a href="/payment-toolkit/">Payment Toolkit (Cheque Back Print)</a></li></ul></div>
+<div><h2>NS-IT</h2><ul><li><a href="/ns-it/download/">Download</a></li><li><a href="/ns-it/guides/">Guides</a></li><li><a href="/ns-it/how-to/">How to</a></li><li><a href="/ns-it/help/">Help articles</a></li><li><a href="/ns-it/help/faq/">Questions and answers</a></li></ul></div>
+<div><h2>Nivesh Sahayak</h2><ul><li><a href="https://www.niveshsahayak.in/">Nivesh Sahayak</a></li><li><a href="https://app.niveshsahayak.in/">NSBiz App</a></li><li><a href="https://deskorg.niveshsahayak.in/">DeskOrg</a></li><li><a href="https://designs.niveshsahayak.in/">Website designs</a></li><li><a href="https://sponsor.niveshsahayak.in/">Support us</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms-of-use/">Terms of use</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/licences/">Open-source licences</a></li></ul></div>
+</div>
+<div class="wrap ft-bot"><p>&copy; 2026 Nivesh Sahayak. All rights reserved. Our tools are independent: they are not made by or linked to Microsoft, the makers of ZEEFA, or any bank.</p>
+<p class="credit"><span data-ns-credit>Designed &amp; Developed by: <a href="https://www.niveshsahayak.in/">Nivesh Sahayak</a></span></p></div>
+</footer>
+<script src="/site.js?v=6e8fb7c0" defer></script>
+<script src="https://assets.niveshsahayak.in/assets/credit.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "489c5d5c177c4e4886cd9419c1867b06"}'></script>
+</body>
+</html>

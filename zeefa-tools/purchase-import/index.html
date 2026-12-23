@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZEEFA Purchase Import: purchase bills from Excel | ZEEFA tools</title>
+<meta name="description" content="How ZEEFA Purchase Import works: type purchase bills in Excel with ZEEFA&#x27;s own names, check every row, import in one go and undo if needed.">
+<link rel="canonical" href="https://tools.niveshsahayak.in/zeefa-tools/purchase-import/">
+
+<meta name="theme-color" content="#0B3F3B">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nivesh Sahayak Tools">
+<meta property="og:title" content="ZEEFA Purchase Import"><meta property="og:description" content="How ZEEFA Purchase Import works: type purchase bills in Excel with ZEEFA&#x27;s own names, check every row, import in one go and undo if needed.">
+<meta property="og:url" content="https://tools.niveshsahayak.in/zeefa-tools/purchase-import/"><meta property="og:image" content="https://tools.niveshsahayak.in/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/icon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/site.css?v=6e8fb7c0">
+<script>(function(){try{var t=localStorage.getItem('nsit-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://tools.niveshsahayak.in/zeefa-tools/purchase-import/", "url": "https://tools.niveshsahayak.in/zeefa-tools/purchase-import/", "name": "ZEEFA Purchase Import", "description": "How ZEEFA Purchase Import works: type purchase bills in Excel with ZEEFA's own names, check every row, import in one go and undo if needed.", "inLanguage": "en", "dateModified": "2026-12-23", "isPartOf": {"@id": "https://tools.niveshsahayak.in/#site"}, "publisher": {"@id": "https://tools.niveshsahayak.in/#org"}}, {"@type": "WebSite", "@id": "https://tools.niveshsahayak.in/#site", "url": "https://tools.niveshsahayak.in/", "name": "Nivesh Sahayak Tools", "publisher": {"@id": "https://tools.niveshsahayak.in/#org"}}, {"@type": "Organization", "@id": "https://tools.niveshsahayak.in/#org", "name": "Nivesh Sahayak", "url": "https://www.niveshsahayak.in/", "logo": "https://tools.niveshsahayak.in/img/icon-512.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://tools.niveshsahayak.in/"}, {"@type": "ListItem", "position": 2, "name": "ZEEFA tools", "item": "https://tools.niveshsahayak.in/zeefa-tools/"}, {"@type": "ListItem", "position": 3, "name": "ZEEFA Purchase Import", "item": "https://tools.niveshsahayak.in/zeefa-tools/purchase-import/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I paste bills from my supplier's Excel file?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if the columns are the same as the template. For another layout use More... &rsaquo; Columns of this file..., tell the tools which column holds what, and save the layout under a name for next time."}}, {"@type": "Question", "name": "Does it handle reverse charge, TCS and GST TDS?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The template has columns for TCS, GST TDS and reverse charge, and the tools post them the way ZEEFA's own bills do. Check the first such bill in ZEEFA after importing it."}}, {"@type": "Question", "name": "What if I import a bill by mistake?", "acceptedAnswer": {"@type": "Answer", "text": "Close ZEEFA and press Undo last import. It removes exactly that import's bills, as long as nothing was changed in ZEEFA after it."}}]}]}</script>
+</head>
+<body class="k-about">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><div class="wrap hd-in">
+<a class="brand" href="/" aria-label="Nivesh Sahayak Tools home"><span class="mk"><img class="mk-l" src="/img/ns-mark-light.webp" alt="" width="68" height="48"><img class="mk-d" src="/img/ns-mark-dark.webp" alt="" width="68" height="48"></span><span><b>NS Tools</b><small>by Nivesh Sahayak</small></span></a>
+<nav class="nav" aria-label="Main"><a href="/">All tools</a><a href="/ns-it/">NS-IT</a><a href="/zeefa-tools/">ZEEFA tools</a><a href="/payment-toolkit/">Payment Toolkit</a><a href="/contact/">Contact</a></nav>
+<button class="theme" type="button" aria-label="Switch light or dark look" data-theme-btn><span aria-hidden="true"></span></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" data-menu><span aria-hidden="true"></span></button>
+</div></header>
+<nav class="subnav" aria-label="ZEEFA tools"><div class="wrap"><a href="/zeefa-tools/">ZEEFA tools</a><a href="/zeefa-tools/purchase-import/" aria-current="page">Purchase import</a><a href="/zeefa-tools/gstr-2b-check/">GSTR-2B check</a><a href="/zeefa-tools/daily-report-maker/">Daily report</a><a href="/zeefa-tools/install-and-key/">Install and key</a></div></nav>
+<main id="main" class="wrap main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Tools</a> <span aria-hidden="true">&rsaquo;</span> <a href="/zeefa-tools/">ZEEFA tools</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">ZEEFA Purchase Import</span></nav>
+
+<article class="doc">
+<h1>ZEEFA Purchase Import</h1>
+
+<p class="lead">Stop typing purchase bills twice: once in Excel and again in ZEEFA.</p>
+
+<p>Purchase Import is the main page of ZEEFA tools. You type (or paste) purchase bills into an Excel workbook, the tools check them against ZEEFA's own suppliers, items and accounts, and one press brings all of them into ZEEFA.</p>
+<figure><img src="/img/zt-bill-sheet.webp" width="1400" height="128" alt="The Purchases sheet with three sample bills: bill number, date, supplier, item or expense account, amount and GST percentage" loading="lazy"><figcaption>The Purchases sheet (sample bills). A bill with two GST rates takes two rows.</figcaption></figure>
+<h2>Type the bills</h2>
+<ol class="steps">
+<li>In ZEEFA tools press <b>Open this file</b> (or <b>New blank file...</b> for a new month). Press <b>Enable Content</b> if Excel shows the yellow bar.</li>
+<li>One row per bill line: Bill No, Bill Date, Supplier Name, then an <b>Item</b> (goods) or an <b>Expense Account</b> (for example freight or repairs), the amount and the GST %.</li>
+<li>Start typing a supplier, item or account: a search window opens with ZEEFA's own names. Pick one and the GSTIN, HSN, unit and GST % fill themselves.</li>
+<li>Several GST rates in one bill: one row per rate. The rows after the first may leave Bill No, Bill Date and Supplier empty.</li>
+<li>Watch the <b>Total check</b> column: it says OK when the rows of a bill add up to its Bill Total, and in red how much is missing when they do not.</li>
+</ol>
+<p>A supplier you used before brings back what you bought from them last time, in light yellow cells, so a repeat bill needs only the new amount. Check those cells before you go on.</p>
+
+<h2>Check and import</h2>
+<ol class="steps">
+<li>Save the workbook and press <kbd>Ctrl</kbd> <kbd>Shift</kbd> <kbd>K</kbd> in Excel. It saves, closes the file and hands it to the tools, which check it at once. (Or press <b>3. Check the file</b> in the tools.)</li>
+<li>Read the list. <b>Ready</b> bills will be imported, <b>Already in ZEEFA</b> are skipped, red rows say what to fix and in which Excel row.</li>
+<li>A name ZEEFA does not know turns the bill red: press <b>Fix names</b> and pick ZEEFA's name. Your choice is remembered next time. A new supplier can be added to ZEEFA from there.</li>
+<li>Close ZEEFA on every computer, press <b>4. Import into ZEEFA</b> and answer Yes. A safety copy of the database is made first.</li>
+<li>Say Yes when the tools offer to move the imported bills to the <b>Imported</b> sheet. Then open ZEEFA and look at one or two new bills.</li>
+</ol>
+
+<h2>More than purchase bills</h2>
+<div class="tbl"><table>
+<thead><tr><th scope="col">Sheet in the workbook</th><th scope="col">Key in Excel</th><th scope="col">Where in the tools</th></tr></thead>
+<tbody>
+<tr><td>Purchases</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>P</kbd></td><td>The main page</td></tr>
+<tr><td>Cash (money paid or received in cash)</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>H</kbd></td><td>More... &rsaquo; Journal and cash entries</td></tr>
+<tr><td>Journal</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>J</kbd></td><td>More... &rsaquo; Journal and cash entries</td></tr>
+<tr><td>Debit Notes (to suppliers and customers)</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>D</kbd></td><td>More... &rsaquo; Debit notes</td></tr>
+<tr><td>Credit Notes (to customers)</td><td><kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd></td><td>More... &rsaquo; Credit notes to customers</td></tr>
+</tbody></table></div>
+<p>Credit and debit notes to customers need an e-invoice: after importing them, make the IRN for each note in ZEEFA, as you do for a sale bill. Undo last import covers purchase bills only; correct a wrong cash entry, journal or note in ZEEFA.</p>
+
+<h2>If something goes wrong</h2>
+<ul>
+<li><b>"ZEEFA is open":</b> close ZEEFA on every computer, then press Import again.</li>
+<li><b>An imported bill looks wrong:</b> close ZEEFA, press <b>Undo last import</b>, correct the Excel file and import again.</li>
+<li><b>The search window does not open in Excel:</b> press Enable Content, or close the file and open it again from the tools.</li>
+<li><b>Something else:</b> press <b>Problem? Contact developer</b> at the bottom of the window. It prepares a message with the details we need, without your bills or password.</li>
+</ul>
+<p><a class="btn pri" href="https://wa.me/918054009300?text=Hello%20Nivesh%20Sahayak%2C%20I%20would%20like%20ZEEFA%20tools%20for%20my%20business.">Ask for ZEEFA tools on WhatsApp</a></p>
+<p class="note"><b>Independent tool.</b> ZEEFA tools are made by Nivesh Sahayak to work with the ZEEFA accounting software. They are not made by, sold by or linked to the makers of ZEEFA. ZEEFA is the name of its owners' software.</p>
+<section class="faq"><h2>Questions and answers</h2><details><summary>Can I paste bills from my supplier&#x27;s Excel file?</summary><div>Yes, if the columns are the same as the template. For another layout use More... &rsaquo; Columns of this file..., tell the tools which column holds what, and save the layout under a name for next time.</div></details><details><summary>Does it handle reverse charge, TCS and GST TDS?</summary><div>Yes. The template has columns for TCS, GST TDS and reverse charge, and the tools post them the way ZEEFA's own bills do. Check the first such bill in ZEEFA after importing it.</div></details><details><summary>What if I import a bill by mistake?</summary><div>Close ZEEFA and press Undo last import. It removes exactly that import's bills, as long as nothing was changed in ZEEFA after it.</div></details></section>
+</article>
+
+<aside class="related"><h2>More about ZEEFA tools</h2><ul class="cards"><li><a href="/zeefa-tools/"><b>ZEEFA tools</b><span>ZEEFA tools bring purchase bills, cash entries, journals and notes from Excel into ZEEFA, check GSTR-2B and make the daily report. Free, with undo.</span></a></li><li><a href="/zeefa-tools/gstr-2b-check/"><b>GSTR-2B check</b><span>Compare the month&#x27;s GSTR-2B with the purchase book in ZEEFA: bills not in ZEEFA, amounts that differ, new suppliers, and a ready file of missing bills.</span></a></li><li><a href="/zeefa-tools/daily-report-maker/"><b>ZEEFA Daily Report Maker</b><span>Make the daily dispatch and arrival report from the bills in ZEEFA, one locked Excel sheet per day, in your own report layout. Set up for your business.</span></a></li><li><a href="/zeefa-tools/install-and-key/"><b>Install ZEEFA tools and get the key</b><span>Install ZEEFA tools, ask for the free key for your computer on WhatsApp, connect to ZEEFA&#x27;s database the first time, and set an optional PIN lock.</span></a></li></ul></aside>
+</main>
+<footer class="ft">
+<div class="wrap ft-top">
+<div class="ft-brand"><a class="brand" href="/"><span class="mk"><img class="mk-l" src="/img/ns-mark-light.webp" alt="" width="68" height="48"><img class="mk-d" src="/img/ns-mark-dark.webp" alt="" width="68" height="48"></span><span><b>Nivesh Sahayak Tools</b><small>Free tools for small businesses</small></span></a>
+<p>Windows programs and Excel toolkits for offices and small businesses in India. Free to use, and your data stays on your own computer.</p>
+<p class="free"><b>Free forever.</b> Every Nivesh Sahayak tool is free to use, and always will be. <a class="sup" href="https://sponsor.niveshsahayak.in/">Support us</a></p></div>
+<div><h2>Tools</h2><ul><li><a href="/ns-it/">NS-IT issue tracker</a></li><li><a href="/zeefa-tools/purchase-import/">ZEEFA Purchase Import</a></li><li><a href="/zeefa-tools/daily-report-maker/">ZEEFA Daily Report Maker</a></li><li><a href="/zeefa-tools/">ZEEFA tools</a></li><li><a href="/payment-toolkit/">Payment Toolkit (Cheque Back Print)</a></li></ul></div>
+<div><h2>NS-IT</h2><ul><li><a href="/ns-it/download/">Download</a></li><li><a href="/ns-it/guides/">Guides</a></li><li><a href="/ns-it/how-to/">How to</a></li><li><a href="/ns-it/help/">Help articles</a></li><li><a href="/ns-it/help/faq/">Questions and answers</a></li></ul></div>
+<div><h2>Nivesh Sahayak</h2><ul><li><a href="https://www.niveshsahayak.in/">Nivesh Sahayak</a></li><li><a href="https://app.niveshsahayak.in/">NSBiz App</a></li><li><a href="https://deskorg.niveshsahayak.in/">DeskOrg</a></li><li><a href="https://designs.niveshsahayak.in/">Website designs</a></li><li><a href="https://sponsor.niveshsahayak.in/">Support us</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms-of-use/">Terms of use</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/licences/">Open-source licences</a></li></ul></div>
+</div>
+<div class="wrap ft-bot"><p>&copy; 2026 Nivesh Sahayak. All rights reserved. Our tools are independent: they are not made by or linked to Microsoft, the makers of ZEEFA, or any bank.</p>
+<p class="credit"><span data-ns-credit>Designed &amp; Developed by: <a href="https://www.niveshsahayak.in/">Nivesh Sahayak</a></span></p></div>
+</footer>
+<script src="/site.js?v=6e8fb7c0" defer></script>
+<script src="https://assets.niveshsahayak.in/assets/credit.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "489c5d5c177c4e4886cd9419c1867b06"}'></script>
+</body>
+</html>

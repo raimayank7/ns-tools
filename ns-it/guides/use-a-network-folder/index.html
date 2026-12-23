@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use NS-IT with a shared network folder in the office | NS-IT</title>
+<meta name="description" content="Share NS-IT issues through a Windows shared folder on an office PC: making the share, running the setup, the locking test and one-at-a-time use.">
+<link rel="canonical" href="https://tools.niveshsahayak.in/ns-it/guides/use-a-network-folder/">
+
+<meta name="theme-color" content="#0B3F3B">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Nivesh Sahayak Tools">
+<meta property="og:title" content="Use a shared network folder"><meta property="og:description" content="Share NS-IT issues through a Windows shared folder on an office PC: making the share, running the setup, the locking test and one-at-a-time use.">
+<meta property="og:url" content="https://tools.niveshsahayak.in/ns-it/guides/use-a-network-folder/"><meta property="og:image" content="https://tools.niveshsahayak.in/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/icon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/site.css?v=6e8fb7c0">
+<script>(function(){try{var t=localStorage.getItem('nsit-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}})()</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["WebPage", "Article"], "@id": "https://tools.niveshsahayak.in/ns-it/guides/use-a-network-folder/", "url": "https://tools.niveshsahayak.in/ns-it/guides/use-a-network-folder/", "name": "Use a shared network folder", "description": "Share NS-IT issues through a Windows shared folder on an office PC: making the share, running the setup, the locking test and one-at-a-time use.", "inLanguage": "en", "dateModified": "2026-12-23", "isPartOf": {"@id": "https://tools.niveshsahayak.in/#site"}, "publisher": {"@id": "https://tools.niveshsahayak.in/#org"}, "headline": "Use a shared network folder", "author": {"@id": "https://tools.niveshsahayak.in/#org"}}, {"@type": "WebSite", "@id": "https://tools.niveshsahayak.in/#site", "url": "https://tools.niveshsahayak.in/", "name": "Nivesh Sahayak Tools", "publisher": {"@id": "https://tools.niveshsahayak.in/#org"}}, {"@type": "Organization", "@id": "https://tools.niveshsahayak.in/#org", "name": "Nivesh Sahayak", "url": "https://www.niveshsahayak.in/", "logo": "https://tools.niveshsahayak.in/img/icon-512.png"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Tools", "item": "https://tools.niveshsahayak.in/"}, {"@type": "ListItem", "position": 2, "name": "NS-IT", "item": "https://tools.niveshsahayak.in/ns-it/"}, {"@type": "ListItem", "position": 3, "name": "Guides", "item": "https://tools.niveshsahayak.in/ns-it/guides/"}, {"@type": "ListItem", "position": 4, "name": "Use a shared network folder", "item": "https://tools.niveshsahayak.in/ns-it/guides/use-a-network-folder/"}]}]}</script>
+</head>
+<body class="k-guide">
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><div class="wrap hd-in">
+<a class="brand" href="/" aria-label="Nivesh Sahayak Tools home"><span class="mk"><img class="mk-l" src="/img/ns-mark-light.webp" alt="" width="68" height="48"><img class="mk-d" src="/img/ns-mark-dark.webp" alt="" width="68" height="48"></span><span><b>NS Tools</b><small>by Nivesh Sahayak</small></span></a>
+<nav class="nav" aria-label="Main"><a href="/">All tools</a><a href="/ns-it/">NS-IT</a><a href="/zeefa-tools/">ZEEFA tools</a><a href="/payment-toolkit/">Payment Toolkit</a><a href="/contact/">Contact</a></nav>
+<button class="theme" type="button" aria-label="Switch light or dark look" data-theme-btn><span aria-hidden="true"></span></button>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" data-menu><span aria-hidden="true"></span></button>
+</div></header>
+<nav class="subnav" aria-label="NS-IT"><div class="wrap"><a href="/ns-it/">NS-IT</a><a href="/ns-it/what-is-ns-it/">What is it</a><a href="/ns-it/guides/">Guides</a><a href="/ns-it/how-to/">How to</a><a href="/ns-it/help/">Help</a><a href="/ns-it/download/">Download</a></div></nav>
+<main id="main" class="wrap main">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Tools</a> <span aria-hidden="true">&rsaquo;</span> <a href="/ns-it/">NS-IT</a> <span aria-hidden="true">&rsaquo;</span> <a href="/ns-it/guides/">Guides</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">Use a shared network folder</span></nav>
+
+<article class="doc">
+<h1>Use a shared network folder</h1>
+<p class="upd">Updated 23 December 2026</p>
+<p class="lead">Choice 03 keeps the issues in a Windows shared folder. Several people can use it, one at a time.</p>
+
+<h2>Make the shared folder</h2>
+<ol class="steps">
+<li>On the office PC that will hold the issues, make a folder, for example <span class="path">D:\NS-IT</span>.</li>
+<li>Right-click it &rsaquo; <b>Properties</b> &rsaquo; <b>Sharing</b> &rsaquo; <b>Advanced Sharing</b> &rsaquo; tick <b>Share this folder</b> &rsaquo; <b>Permissions</b>: give the people who use NS-IT <b>Change</b> and <b>Read</b>.</li>
+<li>Note the address shown, for example <code>\\OFFICE-PC\NS-IT</code>.</li>
+</ol>
+
+<h2>Set up each PC</h2>
+<ol class="steps">
+<li>Run <b>Setup Issue Tracker.bat</b> and choose <b>03 Network folder</b>.</li>
+<li>Choose the shared folder (the same one on every PC).</li>
+<li>The setup tests that the folder really locks files. This takes a few seconds. If it says <i>this shared folder does not lock files</i>, the folder is not safe for a database: use another folder or the <a href="/ns-it/guides/set-up-an-office-server/">office server</a>.</li>
+</ol>
+
+<h2>Things to know</h2>
+<ul><li>Only one person at a time; the others are told who has it open.</li>
+<li>The database uses SQLite's rollback journal, which is the safe way over a network.</li>
+<li>The PC with the shared folder must be on whenever someone uses NS-IT.</li>
+<li>For a team working at the same time, the office server is the better choice.</li></ul>
+
+
+</article>
+<div class="sponsor" data-sponsor hidden></div>
+<aside class="related"><h2>Read next</h2><ul class="cards"><li><a href="/ns-it/guides/use-a-cloud-synced-folder/"><b>Use NS-IT on two PCs with a cloud folder</b><span>Keep one NS-IT issue list on a home PC and an office PC through OneDrive or Dropbox, safely, one PC at a time, with conflict protection.</span></a></li><li><a href="/ns-it/guides/move-ns-it-to-a-new-pc/"><b>Move NS-IT to a new PC</b><span>Move your NS-IT issues, screenshots, projects and settings from an old Windows PC to a new one, for each storage choice.</span></a></li><li><a href="/ns-it/guides/join-an-office-server/"><b>Join an office server</b><span>Connect a PC to your office NS-IT server with the join code: run the setup, choose Join the office server, type the code, and start logging.</span></a></li><li><a href="/ns-it/guides/uninstall-ns-it/"><b>Uninstall NS-IT</b><span>Remove NS-IT from Windows: stop it, run the uninstaller, choose whether to keep your issues and screenshots, and remove the start-up entry.</span></a></li></ul></aside>
+</main>
+<footer class="ft">
+<div class="wrap ft-top">
+<div class="ft-brand"><a class="brand" href="/"><span class="mk"><img class="mk-l" src="/img/ns-mark-light.webp" alt="" width="68" height="48"><img class="mk-d" src="/img/ns-mark-dark.webp" alt="" width="68" height="48"></span><span><b>Nivesh Sahayak Tools</b><small>Free tools for small businesses</small></span></a>
+<p>Windows programs and Excel toolkits for offices and small businesses in India. Free to use, and your data stays on your own computer.</p>
+<p class="free"><b>Free forever.</b> Every Nivesh Sahayak tool is free to use, and always will be. <a class="sup" href="https://sponsor.niveshsahayak.in/">Support us</a></p></div>
+<div><h2>Tools</h2><ul><li><a href="/ns-it/">NS-IT issue tracker</a></li><li><a href="/zeefa-tools/purchase-import/">ZEEFA Purchase Import</a></li><li><a href="/zeefa-tools/daily-report-maker/">ZEEFA Daily Report Maker</a></li><li><a href="/zeefa-tools/">ZEEFA tools</a></li><li><a href="/payment-toolkit/">Payment Toolkit (Cheque Back Print)</a></li></ul></div>
+<div><h2>NS-IT</h2><ul><li><a href="/ns-it/download/">Download</a></li><li><a href="/ns-it/guides/">Guides</a></li><li><a href="/ns-it/how-to/">How to</a></li><li><a href="/ns-it/help/">Help articles</a></li><li><a href="/ns-it/help/faq/">Questions and answers</a></li></ul></div>
+<div><h2>Nivesh Sahayak</h2><ul><li><a href="https://www.niveshsahayak.in/">Nivesh Sahayak</a></li><li><a href="https://app.niveshsahayak.in/">NSBiz App</a></li><li><a href="https://deskorg.niveshsahayak.in/">DeskOrg</a></li><li><a href="https://designs.niveshsahayak.in/">Website designs</a></li><li><a href="https://sponsor.niveshsahayak.in/">Support us</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="/about/">About us</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/terms-of-use/">Terms of use</a></li><li><a href="/disclaimer/">Disclaimer</a></li><li><a href="/licences/">Open-source licences</a></li></ul></div>
+</div>
+<div class="wrap ft-bot"><p>&copy; 2026 Nivesh Sahayak. All rights reserved. Our tools are independent: they are not made by or linked to Microsoft, the makers of ZEEFA, or any bank.</p>
+<p class="credit"><span data-ns-credit>Designed &amp; Developed by: <a href="https://www.niveshsahayak.in/">Nivesh Sahayak</a></span></p></div>
+</footer>
+<script src="/site.js?v=6e8fb7c0" defer></script>
+<script src="https://assets.niveshsahayak.in/assets/credit.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "489c5d5c177c4e4886cd9419c1867b06"}'></script>
+</body>
+</html>
