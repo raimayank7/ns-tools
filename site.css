@@ -1,4 +1,4 @@
-/* NS Tools: "Workbench" look. Warm paper, ink lines, safety-yellow highlights, one colour per tool. */
+/* NS Tools: base layout (Workbench), with the Soft Glass look on top at the end of this file. Warm paper, ink lines, safety-yellow highlights, one colour per tool. */
 :root{--bg:#F3F0E8;--card:#FFFFFF;--ink:#15171C;--soft:#545862;--line:#DDD7CA;--edge:#15171C;--tint:#ECE7DA;
 --link:#2747D6;--yel:#FFCF3F;--yelbg:#FFF4CC;--tool:#2747D6;--bar:#15171C;--barink:#F3F0E8;--barsoft:#A9ACB5;
 --shade:4px 4px 0 var(--edge);--shade2:6px 6px 0 var(--edge);--grid:rgba(39,71,214,.08);
@@ -157,3 +157,66 @@ border:1.5px solid var(--edge);border-radius:12px;box-shadow:var(--shade2)}
 @media (max-width:420px){.ft-top{grid-template-columns:1fr}}
 @media print{.hd,.ft,.sponsor,.related,.crumbs,.subnav{display:none}.doc,.hero{border:0;box-shadow:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}.hero img{transform:none}}
+
+/* ===== Soft Glass look (owner chose it, 23 Dec 2026) ===== */
+/* Option: Soft Glass - pastel gradient background, frosted cards, rounded, modern app feel */
+:root{--bg:#EEF1FF;--card:rgba(255,255,255,.72);--ink:#1B1E3A;--soft:#585D7E;--line:rgba(27,30,58,.10);--edge:rgba(27,30,58,.10);--tint:rgba(99,102,241,.08);--link:#4F46E5;--yel:#6366F1;--yelbg:rgba(99,102,241,.10);--bar:rgba(255,255,255,.7);--barink:#1B1E3A;--barsoft:#6B6F90;
+--shade:0 8px 30px rgba(79,70,229,.10);--shade2:0 18px 44px rgba(79,70,229,.18);--grid:transparent;--fh:'Plus Jakarta Sans',system-ui,sans-serif;--fb:'Plus Jakarta Sans',system-ui,sans-serif;--fm:'JetBrains Mono',monospace}
+:root[data-theme=dark]{--bg:#0D0F1E;--card:rgba(30,33,60,.66);--ink:#EDEEFF;--soft:#A4A8CF;--line:rgba(255,255,255,.09);--edge:rgba(255,255,255,.09);--tint:rgba(129,140,248,.12);--link:#A5B4FC;--yel:#818CF8;--yelbg:rgba(129,140,248,.16);--bar:rgba(13,15,30,.7);--barink:#EDEEFF;--shade:0 8px 30px rgba(0,0,0,.45);--shade2:0 18px 44px rgba(0,0,0,.55)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0D0F1E;--card:rgba(30,33,60,.66);--ink:#EDEEFF;--soft:#A4A8CF;--line:rgba(255,255,255,.09);--edge:rgba(255,255,255,.09);--tint:rgba(129,140,248,.12);--link:#A5B4FC;--yel:#818CF8;--yelbg:rgba(129,140,248,.16);--bar:rgba(13,15,30,.7);--barink:#EDEEFF;--shade:0 8px 30px rgba(0,0,0,.45);--shade2:0 18px 44px rgba(0,0,0,.55)}}
+body{background:radial-gradient(1200px 700px at 10% -10%,#C7D2FE 0,transparent 60%),radial-gradient(900px 600px at 100% 10%,#BBF7D0 0,transparent 55%),radial-gradient(900px 700px at 50% 110%,#FBCFE8 0,transparent 60%),var(--bg);background-attachment:fixed}
+:root[data-theme=dark] body{background:radial-gradient(1200px 700px at 10% -10%,#312E81 0,transparent 60%),radial-gradient(900px 600px at 100% 10%,#064E3B 0,transparent 55%),radial-gradient(900px 700px at 50% 110%,#701A75 0,transparent 60%),var(--bg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body{background:radial-gradient(1200px 700px at 10% -10%,#312E81 0,transparent 60%),radial-gradient(900px 600px at 100% 10%,#064E3B 0,transparent 55%),radial-gradient(900px 700px at 50% 110%,#701A75 0,transparent 60%),var(--bg)}}
+.mk-l{display:block!important}.mk-d{display:none!important}
+:root[data-theme=dark] .mk-l{display:none!important}:root[data-theme=dark] .mk-d{display:block!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mk-l{display:none!important}:root:not([data-theme=light]) .mk-d{display:block!important}}
+.hd{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav a:hover{background:var(--tint)}.theme,.menu{border-color:var(--line)}
+h1,h2,h3{font-stretch:100%;letter-spacing:-.02em}
+.doc,.hero,.tools a,.cards a,.faq details,.feat div,.subnav{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.hero{border:1px solid rgba(255,255,255,.6);border-radius:28px;background:var(--card);box-shadow:var(--shade2)}
+.hero h1{background:linear-gradient(90deg,#4F46E5,#0EA5E9 60%,#10B981);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .kicker{border:0;border-radius:999px;background:var(--yelbg);color:var(--link);text-transform:none;letter-spacing:0;font-family:var(--fb);font-size:.88rem;padding:6px 14px}
+.hero img{transform:none;border:0;border-radius:18px}
+.doc{border:1px solid rgba(255,255,255,.55);border-radius:24px}
+.doc h2:before{border:0;border-radius:4px;background:linear-gradient(135deg,#6366F1,#10B981)}
+ol.steps>li:before{border:0;border-radius:12px;background:linear-gradient(135deg,#6366F1,#0EA5E9);color:#fff}
+.tools a{border:1px solid rgba(255,255,255,.55);border-top:1px solid rgba(255,255,255,.55);border-radius:22px}
+.tools a:hover{transform:translateY(-4px);box-shadow:0 18px 40px color-mix(in srgb,var(--tc) 30%,transparent)}
+.tools .ti,.tools img{border-radius:16px}
+.btn{border:0;border-radius:14px}.btn.pri{background:linear-gradient(135deg,#6366F1,#0EA5E9);color:#fff;box-shadow:0 8px 20px rgba(99,102,241,.35)}
+.btn.sec{background:var(--card);box-shadow:inset 0 0 0 1px var(--line)}.btn:hover{transform:translateY(-2px)}
+.cards a,.faq details,.feat div{border-radius:18px;border-color:rgba(255,255,255,.55)}.tbl{border-radius:16px;border-color:var(--line)}
+.band{border-top:0}
+.ft{background:#12142B;border-top:0}.ft h2{color:#A5B4FC}.ft .sup{background:linear-gradient(135deg,#6366F1,#0EA5E9);color:#fff}
+.subnav{border-radius:0;box-shadow:inset 0 -3px 0 var(--tool)}
+/* credit line wraps on very small phones */
+.ft-bot .credit{max-width:100%}.ft-bot .credit a.ns-credit,.ft-bot .credit .ns-credit{max-width:100%;flex-wrap:wrap!important;white-space:normal!important}
+/* very small phones: nothing wider than the screen */
+.tools{grid-template-columns:repeat(auto-fill,minmax(min(310px,100%),1fr))}
+.cards{grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))}
+.doc a{overflow-wrap:anywhere}
+@media (max-width:360px){kbd{white-space:normal}}
+/* Soft Glass, no square boxes (owner, 23 Dec 2026): soft tiles without outlines, round markers, pill tabs and buttons */
+.cards a,.feat div,.faq details{border:0;background:color-mix(in srgb,var(--tint) 70%,transparent);box-shadow:none}
+.cards a:hover{border:0;background:var(--yelbg);transform:translateY(-2px);box-shadow:0 10px 24px rgba(79,70,229,.14)}
+.faq details[open]{border:0;background:var(--yelbg)}
+.faq summary:before{border:0;border-radius:50%;background:linear-gradient(135deg,#6366F1,#0EA5E9);color:#fff;line-height:20px}
+.doc h2:before{border-radius:50%;width:.5em;height:.5em}
+ol.steps>li:before{border-radius:50%}
+ol.steps>li:not(:last-child):after{border-left-style:solid;border-left-color:var(--yelbg)}
+.subnav a,.btn,.hero .kicker,.theme,.menu,.nav a{border-radius:999px}
+.subnav a{border:0}
+.subnav a:hover{background:var(--tint);border:0}
+.subnav a[aria-current=page]{border:0;background:var(--yelbg);color:var(--link)}
+.tbl{border:0;background:color-mix(in srgb,var(--tint) 50%,transparent)}
+th{background:transparent;border-bottom:1px solid var(--line)}
+tbody tr:nth-child(even) td{background:transparent}
+figure img{border:0;border-radius:16px;box-shadow:var(--shade)}
+code,.path{border-radius:6px}
+kbd{border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;background:var(--card)}
+.tools .ti,.tools img{border-radius:50%}
+.note,.warn,.tip{border:0;border-radius:16px}
+.note{background:var(--tint)}.pk{border:0;border-radius:18px;background:var(--tint)}
+.upd,.crumbs,.hero .small,.tools em,th{text-transform:none;letter-spacing:0;font-family:var(--fb);font-weight:600}
+.brand small{text-transform:none;letter-spacing:0;font-family:var(--fb);font-size:.78rem}.ft h2{text-transform:none;letter-spacing:0;font-family:var(--fb);font-size:.95rem}
