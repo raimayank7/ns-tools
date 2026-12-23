@@ -1,0 +1,14 @@
+{
+  "version": "2.8.0",
+  "date": "23 Dec 2026",
+  "notes": [
+    "Report a problem (in the menu on the left, at the bottom of Purchase import, or Shift+F1) now sends on WhatsApp or by e-mail to Nivesh Sahayak. You see the whole message first and you press Send yourself.",
+    "Check for a new version: once a day the tools quietly look whether a newer version exists. About has Check for a new version too. Nothing is installed by itself.",
+    "About in the menu on the left: the version, what the tools do, your privacy, and the switch for the sponsor cards.",
+    "A small sponsor card in the menu on the left keeps the ZEEFA tools free; About (or a right-click on the card) hides it.",
+    "Every WhatsApp button shows the real WhatsApp logo. What's new opens once by itself after an update.",
+    "A new icon in the NSBiz style, and the Setup installs in one click.",
+    "Ctrl+T opens Make a file for NSBiz (also in the More... menu)."
+  ],
+  "download": "whatsapp"
+}

@@ -96,4 +96,22 @@
       var n = document.querySelector('[data-none]'); if (n) n.hidden = hits.length > 0;
     }).catch(function () {});
   }
+  // catalog: category tabs and the header search filter the tool cards on the home page
+  var grid = document.querySelector('[data-grid]');
+  if (grid) {
+    var cards = [].slice.call(grid.children), tabs = [].slice.call(document.querySelectorAll('.tabs .tab')),
+        hs = document.querySelector('[data-hsearch]'), cnt = document.querySelector('[data-count]'), noneC = document.querySelector('[data-none-cards]'), cat = '';
+    var apply = function () {
+      var w = hs ? words(hs.value) : [], n = 0;
+      cards.forEach(function (c) {
+        var ok = (!cat || c.dataset.g === cat) && w.every(function (x) { return c.dataset.s.indexOf(x) >= 0; });
+        c.hidden = !ok; if (ok) n++;
+      });
+      if (cnt) cnt.textContent = n; if (noneC) noneC.hidden = n > 0;
+    };
+    var pick = function (g) { cat = g; tabs.forEach(function (t) { t.classList.toggle('on', t.dataset.cat === g); t.setAttribute('aria-current', t.dataset.cat === g ? 'true' : 'false'); }); apply(); };
+    tabs.forEach(function (t) { t.addEventListener('click', function (e) { e.preventDefault(); pick(t.dataset.cat); history.replaceState(null, '', t.dataset.cat ? '#g-' + t.dataset.cat : location.pathname); }); });
+    if (hs) hs.addEventListener('input', apply);
+    var m = location.hash.match(/^#g-(\w+)/); if (m) pick(m[1]);
+  }
 })();
