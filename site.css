@@ -468,3 +468,14 @@ h2.cnt span{font-size:.85rem;background:var(--card);border-radius:999px;padding:
 .btn img.wa{width:20px;height:20px;border-radius:50%;background:#fff;flex:none}
 h1.h1i>span{min-width:0;overflow-wrap:anywhere}@media (max-width:420px){h1.h1i img.hi{width:44px;height:44px}h1.h1i{font-size:1.45rem;gap:10px}.doc{padding:20px 16px!important}}
 @media (max-width:960px){.dl{grid-template-columns:minmax(0,1fr)!important}.dl~.sponsor{margin-left:0!important}}
+/* footer All tools (23 Dec 2026, owner: "doesn't look right"): one row per group, tools as round pills with their icon */
+.ftg-rows{display:grid;gap:12px}
+.ftg-rows .ftg{display:grid;grid-template-columns:210px 1fr;gap:6px 18px;align-items:center;padding:10px 0;border-top:1px solid rgba(255,255,255,.07)}
+.ftg-rows .ftg:first-child{border-top:0}
+.ftg-rows .ftg h3{margin:0;font-size:.85rem;color:#A9ACB5}
+.ftg-rows .ftg ul{display:flex;flex-wrap:wrap;gap:8px;columns:auto}
+.ftg-rows .ftg li{margin:0}
+.ftg-rows .ftg a{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border-radius:999px;background:rgba(255,255,255,.06);text-decoration:none!important;font-size:.9rem;color:#E7E9F0}
+.ftg-rows .ftg a:hover{background:rgba(255,255,255,.14)}
+.ftg-rows .ftg img.ti{width:26px;height:26px;border-radius:50%;background:#fff;flex:none}
+@media (max-width:700px){.ftg-rows .ftg{grid-template-columns:1fr}}
