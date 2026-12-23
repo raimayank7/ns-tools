@@ -479,3 +479,27 @@ h1.h1i>span{min-width:0;overflow-wrap:anywhere}@media (max-width:420px){h1.h1i i
 .ftg-rows .ftg a:hover{background:rgba(255,255,255,.14)}
 .ftg-rows .ftg img.ti{width:26px;height:26px;border-radius:50%;background:#fff;flex:none}
 @media (max-width:700px){.ftg-rows .ftg{grid-template-columns:1fr}}
+.tabs{scroll-margin-top:90px}.feature[hidden]{display:none}
+h2.cnt span[data-cat-name]{background:none;box-shadow:none;padding:0;margin:0;font-size:inherit;border-radius:0}
+/* Guides page: every tool with its guides */
+.gsearch{margin:0 0 14px}
+.gjump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.gjump a{display:inline-flex;align-items:center;gap:8px;padding:5px 14px 5px 5px;border-radius:999px;background:var(--tint);text-decoration:none;font-weight:600;font-size:.9rem;color:var(--ink)}
+.gjump a:hover{background:var(--bluebg)}.gjump img.ti{width:26px;height:26px;border-radius:50%;background:#fff}
+.gtool{border-top:1px solid var(--line);padding:22px 0 8px;scroll-margin-top:90px}
+.gt-head{display:flex;gap:16px;align-items:flex-start}.gt-head img.ti{width:56px;height:56px;border-radius:50%;background:#fff;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.gt-head h2{margin:0;font-size:1.3rem}.gt-head h2:before{display:none!important}.gt-head h2 a{color:var(--ink);text-decoration:none}.gt-head p{margin:2px 0 0;color:var(--soft)}
+.gt-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 26px;margin:12px 0 0 72px}
+.gt-cols h3{font-size:.85rem;color:var(--soft);margin:6px 0}.gt-cols ul{list-style:none;padding:0;margin:0}.gt-cols li{margin:0 0 4px}
+.gt-cols a{text-decoration:none}.gt-cols a:hover{text-decoration:underline}
+@media (max-width:760px){.gt-cols{grid-template-columns:1fr;margin-left:0}}
+.popular h2{font-size:1.2rem}.popular h2:before{display:none!important}
+/* Help page */
+.hcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr));gap:14px;margin:6px 0 10px}
+.hcard{background:var(--tint);border-radius:24px;padding:16px 18px}
+.hcard .gt-head img.ti{width:48px;height:48px}.hcard h2{font-size:1.1rem}.hcard .gt-head p{font-size:.85rem}
+.hcard ul{list-style:none;padding:0;margin:10px 0 0 64px}.hcard li{margin:0 0 4px}.hcard ul a{text-decoration:none}.hcard ul a:hover{text-decoration:underline}
+.hcard ul:empty{display:none}
+.hcontact{margin-top:22px;padding:22px;border-radius:24px;background:var(--bluebg)}.hcontact h2{margin-top:0}.hcontact h2:before{display:none!important}
+.hcontact .acts{display:flex;gap:10px;flex-wrap:wrap}
+@media (max-width:520px){.hcard ul{margin-left:0}}

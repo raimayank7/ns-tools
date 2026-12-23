@@ -78,7 +78,8 @@
   if (res) {
     var q = new URLSearchParams(location.search).get('q') || '', box = document.getElementById('sq');
     if (box) box.value = q;
-    var w = words(q);
+    var w = words(q), pop = document.querySelector('[data-popular]');
+    if (pop) pop.hidden = w.length > 0;
     if (w.length) fetch('/search.json').then(function (r) { return r.json(); }).then(function (idx) {
       var hits = idx.map(function (p) {
         var t = p.t.toLowerCase(), d = p.d.toLowerCase(), x = p.x.toLowerCase(), k = p.k.toLowerCase(), sc = 0;
@@ -96,22 +97,58 @@
       var n = document.querySelector('[data-none]'); if (n) n.hidden = hits.length > 0;
     }).catch(function () {});
   }
-  // catalog: category tabs and the header search filter the tool cards on the home page
+  // catalog: category tabs and the header search filter the tool cards on the home page.
+  // Filtered = the featured banner hides, so the results sit right under the tabs (owner: no scrolling to see them).
   var grid = document.querySelector('[data-grid]');
   if (grid) {
     var cards = [].slice.call(grid.children), tabs = [].slice.call(document.querySelectorAll('.tabs .tab')),
-        hs = document.querySelector('[data-hsearch]'), cnt = document.querySelector('[data-count]'), noneC = document.querySelector('[data-none-cards]'), cat = '';
+        hs = document.querySelector('[data-hsearch]'), cnt = document.querySelector('[data-count]'), cname = document.querySelector('[data-cat-name]'),
+        feat = document.querySelector('[data-feature]'), noneC = document.querySelector('[data-none-cards]'), kinds = document.getElementById('kinds'), cat = '';
+    var names = {}; tabs.forEach(function (t) { names[t.dataset.cat] = t.textContent; });
+    var reveal = function () {  // keep the tabs and the first results on screen
+      if (!kinds) return;
+      var hd = document.querySelector('.hd'), top = hd ? hd.getBoundingClientRect().bottom : 0, r = kinds.getBoundingClientRect();
+      if (r.top < top || r.top > window.innerHeight * 0.45) window.scrollTo(0, window.pageYOffset + r.top - top - 10);
+    };
     var apply = function () {
-      var w = hs ? words(hs.value) : [], n = 0;
+      var w = hs ? words(hs.value) : [], n = 0, filtered = !!cat || w.length > 0;
       cards.forEach(function (c) {
         var ok = (!cat || c.dataset.g === cat) && w.every(function (x) { return c.dataset.s.indexOf(x) >= 0; });
         c.hidden = !ok; if (ok) n++;
       });
-      if (cnt) cnt.textContent = n; if (noneC) noneC.hidden = n > 0;
+      if (feat) feat.hidden = filtered;
+      if (cname) cname.textContent = cat ? names[cat] : (w.length ? 'Tools for "' + hs.value.trim() + '"' : 'All tools');
+      if (cnt) cnt.textContent = filtered ? n + (n === 1 ? ' tool' : ' tools') : n;
+      if (noneC) noneC.hidden = n > 0;
     };
-    var pick = function (g) { cat = g; tabs.forEach(function (t) { t.classList.toggle('on', t.dataset.cat === g); t.setAttribute('aria-current', t.dataset.cat === g ? 'true' : 'false'); }); apply(); };
-    tabs.forEach(function (t) { t.addEventListener('click', function (e) { e.preventDefault(); pick(t.dataset.cat); history.replaceState(null, '', t.dataset.cat ? '#g-' + t.dataset.cat : location.pathname); }); });
-    if (hs) hs.addEventListener('input', apply);
-    var m = location.hash.match(/^#g-(\w+)/); if (m) pick(m[1]);
+    var pick = function (g) {
+      cat = names.hasOwnProperty(g) ? g : '';
+      tabs.forEach(function (t) { var on = t.dataset.cat === cat; t.classList.toggle('on', on); t.setAttribute('aria-current', on ? 'true' : 'false'); });
+      apply();
+    };
+    var fromUrl = function () {
+      var m = location.hash.match(/^#g-(\w+)/), q = new URLSearchParams(location.search).get('q');
+      if (hs && q !== null && hs.value !== q) hs.value = q;
+      pick(m ? m[1] : '');
+      if (m || q) reveal();
+    };
+    tabs.forEach(function (t) {
+      t.addEventListener('click', function (e) {
+        e.preventDefault();
+        if (t.dataset.cat === cat) return;
+        history.pushState(null, '', location.pathname + location.search + (t.dataset.cat ? '#g-' + t.dataset.cat : ''));
+        pick(t.dataset.cat);
+        if (cat) { reveal(); return; }
+        // back to All tools: the banner returns, so go to the start of the list
+        var hd = document.querySelector('.hd'), top = hd ? hd.getBoundingClientRect().bottom : 0, hh = document.getElementById('tools');
+        if (hh) window.scrollTo(0, window.pageYOffset + hh.getBoundingClientRect().top - top - 10);
+      });
+    });
+    if (hs) hs.addEventListener('input', function () {
+      var q = hs.value.trim(), u = location.pathname + (q ? '?q=' + encodeURIComponent(q) : '') + location.hash;
+      history.replaceState(null, '', u); apply(); if (q) reveal();
+    });
+    window.addEventListener('popstate', fromUrl);
+    fromUrl();
   }
 })();
