@@ -505,3 +505,5 @@ h2.cnt span[data-cat-name]{background:none;box-shadow:none;padding:0;margin:0;fo
 @media (max-width:520px){.hcard ul{margin-left:0}}
 .get img.wa,.btn img.wa{background:none!important;border-radius:0!important}
 .get svg.wa,.btn svg.wa{width:20px;height:20px;flex:none;fill:currentColor}
+/* tool icons are frameless like the NSBiz program icon (owner 23 Dec 2026): emblem + word pill on a see-through background, no disc, ring or shadow */
+img.ti,img.hi,.tools img,.tools img.ti{border-radius:0!important;background:none!important;box-shadow:none!important;object-fit:contain}
