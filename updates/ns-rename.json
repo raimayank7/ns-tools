@@ -1,15 +1,14 @@
 {
-  "version": "1.1.0",
-  "date": "23 Dec 2026",
+  "version": "1.2.0",
+  "date": "27 Dec 2026",
   "notes": [
-    "After a rename your rules stay, and the list of files is cleared, so the same files are never renamed twice by mistake. Press Reload (F5) to see them again.",
-    "Saved rule sets: type a name under the rules (for example Bills) and press Save. Next time pick it from the list.",
-    "Order of files: number the files by name, by date modified (oldest or newest first) or by the date a photo was taken. A Date column shows that date.",
-    "Undo a rename: pick any of the last 20 renames from a list, not only the last one.",
-    "New button Add files: choose some files instead of a whole folder. Files you drag in are added to the list; Clear list empties it.",
-    "If a file is open in another program (for example Excel or a PDF reader) you are told before renaming, and the message says why a file was not renamed.",
-    "Tick or untick many files at once: select them and press Space, or click the Rename heading for all.",
-    "New keys: Ctrl+Enter rename, Ctrl+Z undo, Ctrl+S save rules, Ctrl+F go to Find, Ctrl+Shift+O add files."
+    "NS Rename has a new look: the Windows 11 style (Fluent), with the NS colours, rounded corners and clear icons on every button. On Windows 10 it uses the same look on a plain background.",
+    "The window picks one of three layouts by itself from your screen size and display scale: Compact on small screens, Standard, and Large with more room for long names.",
+    "Light and dark follow your Windows setting, including the title bar and every small window.",
+    "The number rows sit on two lines (Start at, Step, Digits; then Where and Joiner), so all the rules fit on most screens without scrolling.",
+    "A long note in the list (for example Two files would get this name) now shows in full on two lines instead of being cut.",
+    "Ctrl+Z and Ctrl+Del keep working as usual inside a text box; outside one they undo a rename or empty the list.",
+    "Report a problem shows the real WhatsApp logo, and the report updates as you type."
   ],
-  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-rename-v1.1.0/NS-Rename-Setup.exe"
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-rename-v1.2.0/NS-Rename-Setup.exe"
 }
