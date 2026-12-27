@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "date": "27 Dec 2026",
+  "notes": [
+    "NS Task Board has a new look: the Windows 11 style (Fluent), with the NS colours, rounded corners and clear icons on every button. On Windows 10 it uses the same look on a plain background.",
+    "NS Task Board is now a program fully of its own: it no longer runs on the NS-IT engine, so it starts faster and a fault in another program can never stop it.",
+    "Several people can use it at the same time: on one PC (each Windows user has their own copy) and on several PCs sharing one book. When two PCs save the same entry at the same moment, both changes are kept (the history says so); a copy OneDrive keeps is joined back by itself; and notes and history show who did it (user and PC).",
+    "On the left: To do today (with what is late), Late, This week, Not done, Done and Everything, each with how many tasks (Ctrl+1 to Ctrl+6). At the top: the tasks of one person or of everyone.",
+    "Tasks can repeat every day, week or month: when one is marked done, the next one is made by itself with the next due date. Not done yet opens a done task again.",
+    "High priority tasks come first on their day and carry a mark; late tasks show in red with how many days late.",
+    "Notes and history in one window, Photos with Choose a picture or Paste the copied picture, Copy for WhatsApp, Save for Excel and Copy this list.",
+    "Keep the tasks on this PC, or in a OneDrive, Dropbox or shared folder so the whole office shares one task board. Each task is its own small file, so two PCs never overwrite each other.",
+    "Each morning from 9:30 the tray says how many tasks are due today and late; a click shows them. A backup is made every day (the newest 30 are kept).",
+    "Ctrl+Alt+T adds a task from any program while NS Task Board waits in the tray."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-task-board-v1.1.0/NS-Task-Board-Setup.exe"
+}

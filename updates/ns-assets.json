@@ -1,0 +1,17 @@
+{
+  "version": "1.1.0",
+  "date": "27 Dec 2026",
+  "notes": [
+    "NS Assets has a new look: the Windows 11 style (Fluent), with the NS colours, rounded corners and clear icons on every button. On Windows 10 it uses the same look on a plain background.",
+    "NS Assets is now a program fully of its own: it no longer runs on the NS-IT engine, so it starts faster and a fault in another program can never stop it.",
+    "Several people can use it at the same time: on one PC (each Windows user has their own copy) and on several PCs sharing one book. When two PCs save the same entry at the same moment, both changes are kept (the history says so); a copy OneDrive keeps is joined back by itself; and notes and history show who did it (user and PC).",
+    "On the left: In use, In repair, Warranty ending, Spare, Retired and Everything (Ctrl+1 to Ctrl+6). At the top: one kind of asset or all kinds.",
+    "Warranty ending lists every warranty that ends in the next 60 days or ended in the last 30. Each asset shows how long its warranty still runs.",
+    "Repairs (Ctrl+R): a list of every repair with its date, cost and who did it, and one tick for \"away for repair now\".",
+    "Status: In use, In repair, Spare or Retired. A sold or scrapped asset can be set to Retired so its history stays.",
+    "A serial or licence number typed twice is pointed out before saving. +1 year and +3 years fill the warranty date from the day it was bought.",
+    "At the top: how many assets you own, what they cost and the repairs of this year.",
+    "Notes and history, Photos (the bill, the warranty card), Copy for WhatsApp, Save for Excel, a daily backup, and keep the register on this PC or in a OneDrive, Dropbox or shared folder."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-assets-v1.1.0/NS-Assets-Setup.exe"
+}

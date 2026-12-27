@@ -1,0 +1,16 @@
+{
+  "version": "1.1.0",
+  "date": "27 Dec 2026",
+  "notes": [
+    "NS Web Changes has a new look: the Windows 11 style (Fluent), with the NS colours, rounded corners and clear icons on every button. On Windows 10 it uses the same look on a plain background.",
+    "NS Web Changes is now a program fully of its own: it no longer runs on the NS-IT engine, so it starts faster and a fault in another program can never stop it.",
+    "Several people can use it at the same time: on one PC (each Windows user has their own copy) and on several PCs sharing one book. When two PCs save the same entry at the same moment, both changes are kept (the history says so); a copy OneDrive keeps is joined back by itself; and notes and history show who did it (user and PC).",
+    "On the left: Not done, To do, Working on it, Late, Done and Everything, each with how many changes (Ctrl+1 to Ctrl+6). At the top: the changes of one client or of all.",
+    "One button moves a change on: Working on it, then Done (Ctrl+D). Urgent changes come first; late ones show in red.",
+    "Screenshots: paste the part of the page you copied with Windows key + Shift + S, then Mark up: draw with a red pen or a yellow highlighter where the change goes.",
+    "Open page opens the page of the change in the browser. A client named before fills the website by itself.",
+    "New: Message for the client (Ctrl+M) writes what was done and what is still being worked on, ready for WhatsApp or an e-mail.",
+    "Notes and history, Copy for WhatsApp, Save for Excel, a daily backup, and keep the book on this PC or in a OneDrive, Dropbox or shared folder."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-web-changes-v1.1.0/NS-Web-Changes-Setup.exe"
+}
