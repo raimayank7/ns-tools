@@ -101,9 +101,9 @@
   // Filtered = the featured banner hides, so the results sit right under the tabs (owner: no scrolling to see them).
   var grid = document.querySelector('[data-grid]');
   if (grid) {
-    var cards = [].slice.call(grid.children), tabs = [].slice.call(document.querySelectorAll('.tabs .tab')),
+    var cards = [].slice.call(grid.querySelectorAll('.card')), rowsEl = [].slice.call(grid.querySelectorAll('[data-row]')), tabs = [].slice.call(document.querySelectorAll('.pills [data-cat]')),
         hs = document.querySelector('[data-hsearch]'), cnt = document.querySelector('[data-count]'), cname = document.querySelector('[data-cat-name]'),
-        feat = document.querySelector('[data-feature]'), noneC = document.querySelector('[data-none-cards]'), kinds = document.getElementById('kinds'), cat = '';
+        feat = document.querySelector('[data-slides]'), noneC = document.querySelector('[data-none-cards]'), kinds = document.getElementById('kinds'), cat = '';
     var names = {}; tabs.forEach(function (t) { names[t.dataset.cat] = t.textContent; });
     var reveal = function () {  // keep the tabs and the first results on screen
       if (!kinds) return;
@@ -117,13 +117,16 @@
         c.hidden = !ok; if (ok) n++;
       });
       if (feat) feat.hidden = filtered;
+      grid.classList.toggle('filtering', filtered); grid.classList.toggle('by-cat', !!cat);   // filtered: the rows become one grid of matching tools
+      rowsEl.forEach(function (r) { r.hidden = filtered && !r.querySelector('.card:not([hidden])'); });
+      var hc = document.getElementById('tools'); if (hc) hc.hidden = !filtered;
       if (cname) cname.textContent = cat ? names[cat] : (w.length ? 'Tools for "' + hs.value.trim() + '"' : 'All tools');
       if (cnt) cnt.textContent = filtered ? n + (n === 1 ? ' tool' : ' tools') : n;
       if (noneC) noneC.hidden = n > 0;
     };
     var pick = function (g) {
       cat = names.hasOwnProperty(g) ? g : '';
-      tabs.forEach(function (t) { var on = t.dataset.cat === cat; t.classList.toggle('on', on); t.setAttribute('aria-current', on ? 'true' : 'false'); });
+      tabs.forEach(function (t) { var on = t.dataset.cat === cat; t.classList.toggle('on', on); if (on) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current'); });
       apply();
     };
     var fromUrl = function () {
@@ -144,6 +147,7 @@
         if (hh) window.scrollTo(0, window.pageYOffset + hh.getBoundingClientRect().top - top - 10);
       });
     });
+    grid.querySelectorAll('[data-cat-link]').forEach(function (a) { a.addEventListener('click', function (e) { var p = document.querySelector('.pills [data-cat="' + a.dataset.catLink + '"]'); if (p) { e.preventDefault(); p.click(); } }); });
     if (hs) hs.addEventListener('input', function () {
       var q = hs.value.trim(), u = location.pathname + (q ? '?q=' + encodeURIComponent(q) : '') + location.hash;
       history.replaceState(null, '', u); apply(); if (q) reveal();
@@ -186,4 +190,17 @@
       go(1);
     },4000);
   });
+})();
+// featured banner on the home page: changes every 6 s (pauses while hovered, focused, off screen or in a hidden tab; never with reduced motion); dots pick one
+(function(){
+  var w=document.querySelector('[data-slides]');if(!w)return;
+  var sl=[].slice.call(w.querySelectorAll('[data-slide]')),dots=[].slice.call(w.querySelectorAll('[data-dot]')),i=0,hold=false,seen=true,until=0;
+  if(sl.length<2)return;
+  function show(n){i=(n+sl.length)%sl.length;sl.forEach(function(s,j){s.hidden=j!==i;s.classList.toggle('on',j===i)});dots.forEach(function(d,j){if(j===i)d.setAttribute('aria-current','true');else d.removeAttribute('aria-current')})}
+  dots.forEach(function(d,j){d.addEventListener('click',function(){until=Date.now()+12000;show(j)})});
+  ['mouseenter','focusin','touchstart'].forEach(function(e){w.addEventListener(e,function(){hold=true},{passive:true})});
+  ['mouseleave','focusout','touchend'].forEach(function(e){w.addEventListener(e,function(){hold=false;until=Date.now()+3000},{passive:true})});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){seen=es[0].isIntersecting}).observe(w);
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  setInterval(function(){if(hold||!seen||document.hidden||w.hidden||Date.now()<until)return;show(i+1)},6000);
 })();

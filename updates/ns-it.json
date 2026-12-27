@@ -1,6 +1,6 @@
 {
-  "version": "2.12.0",
+  "version": "2.12.1",
   "date": "2026-12-27",
-  "notes": "The office registers are now separate free programs (NS Machine Log, NS Task Board, NS Complaints, NS Web Changes, NS Assets, NS Meetings, NS Visitors, NS Purchase Requests). NS-IT does one job: problems and screenshots. Registers you kept in NS-IT are safe: NS-IT saves them once as files for Excel and the tray menu > Office registers shows which program does each one.",
-  "download": "https://github.com/raimayank7/ns-tools/releases/download/v2.12.0/NS-IT-Setup.zip"
+  "notes": "NS-IT no longer writes IssueTracker_Diagnostic.txt on the Desktop each time it starts (you can delete that file). Also includes 2.12.0: the office registers are now separate free programs; registers you kept in NS-IT are saved for Excel and listed under tray > Office registers.",
+  "download": "https://github.com/raimayank7/ns-tools/releases/download/v2.12.1/NS-IT-Setup.zip"
 }
