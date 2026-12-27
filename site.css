@@ -513,3 +513,13 @@ img.ti,img.hi,.tools img,.tools img.ti{border-radius:0!important;background:none
 .cards.tg .ti{grid-column:1;grid-row:1/3;width:44px;height:44px;border-radius:0;background:none;box-shadow:none}
 .cards.tg b,.cards.tg span{grid-column:2}
 .cards.tg a:after{grid-column:3}
+
+/* picture strip: arrows and automatic scrolling (site.js) */
+.strip-wrap{position:relative;margin:0 0 22px}.strip-wrap .strip{margin:0;scroll-behavior:smooth}
+.strip-btn{position:absolute;top:calc(50% - 31px);width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:var(--shade2);display:grid;place-items:center;cursor:pointer;opacity:.94;transition:opacity .2s,transform .15s,background .2s;z-index:2}
+.strip-btn.prev{left:-12px}.strip-btn.next{right:-12px}
+.strip-btn:hover{opacity:1;transform:scale(1.06);background:var(--blue);color:#fff;border-color:transparent}
+.strip-btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.strip-btn[disabled]{opacity:0;pointer-events:none}
+@media (max-width:640px){.strip-btn{width:40px;height:40px;top:calc(50% - 25px)}.strip-btn.prev{left:4px}.strip-btn.next{right:4px}}
+@media (prefers-reduced-motion:reduce){.strip-wrap .strip{scroll-behavior:auto}}

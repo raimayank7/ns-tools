@@ -152,3 +152,38 @@
     fromUrl();
   }
 })();
+// picture strip on tool pages: arrows, and it moves on by itself every 4 s (pauses while hovered, touched,
+// in use by the keyboard, scrolled by hand, off screen or in a hidden tab; never with reduced motion)
+(function(){
+  document.querySelectorAll('.strip-wrap').forEach(function(w){
+    var s=w.querySelector('.strip'),pv=w.querySelector('.strip-btn.prev'),nx=w.querySelector('.strip-btn.next');
+    if(!s||!pv||!nx)return;
+    var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var hold=false,seen=true,until=0;
+    function pics(){return Array.prototype.slice.call(s.querySelectorAll('img'))}
+    function atEnd(){return s.scrollLeft+s.clientWidth>=s.scrollWidth-4}
+    function mark(){var none=s.scrollWidth<=s.clientWidth+4;pv.disabled=none||s.scrollLeft<=4;nx.disabled=none;w.classList.toggle('one',none)}
+    function go(dir){
+      var L=s.getBoundingClientRect().left,x=s.scrollLeft,t=null;
+      if(dir>0){if(atEnd()){s.scrollTo({left:0});return}
+        pics().some(function(i){var o=i.getBoundingClientRect().left-L+x;if(o>x+4){t=o;return true}});}
+      else{pics().forEach(function(i){var o=i.getBoundingClientRect().left-L+x;if(o<x-4)t=o});if(t===null)t=0}
+      if(t!==null)s.scrollTo({left:Math.max(0,t-2)});
+    }
+    function rest(ms){until=Date.now()+(ms||8000)}
+    pv.addEventListener('click',function(){rest();go(-1)});
+    nx.addEventListener('click',function(){rest();go(1)});
+    ['mouseenter','focusin','touchstart','pointerdown'].forEach(function(e){w.addEventListener(e,function(){hold=true},{passive:true})});
+    ['mouseleave','focusout','touchend'].forEach(function(e){w.addEventListener(e,function(){hold=false;rest(4000)},{passive:true})});
+    s.addEventListener('wheel',function(){rest()},{passive:true});
+    s.addEventListener('scroll',mark,{passive:true});s.addEventListener('keydown',function(){rest()});
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){seen=es[0].isIntersecting}).observe(s);
+    window.addEventListener('resize',mark);s.querySelectorAll('img').forEach(function(i){i.addEventListener('load',mark)});
+    mark();
+    if(calm)return;
+    setInterval(function(){
+      if(hold||!seen||document.hidden||Date.now()<until||s.scrollWidth<=s.clientWidth+4)return;
+      go(1);
+    },4000);
+  });
+})();
