@@ -1,17 +1,8 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "date": "27 Dec 2026",
   "notes": [
-    "NS Machine Log has a new look: the Windows 11 style (Fluent), with the NS colours, rounded corners and clear icons on every button. On Windows 10 it uses the same look on a plain background.",
-    "NS Machine Log is now a program fully of its own: it no longer runs on the NS-IT engine, so it starts faster and a fault in another program can never stop it.",
-    "Several people can use it at the same time: on one PC (each Windows user has their own copy) and on several PCs sharing one book. When two PCs save the same entry at the same moment, both changes are kept (the history says so); a copy OneDrive keeps is joined back by itself; and notes and history show who did it (user and PC).",
-    "On the left: Down now, Last 7 days, This month, Service due and Everything, each with how many breakdowns (Ctrl+1 to Ctrl+5).",
-    "Breakdown writes down which machine stopped and when; Running again (Ctrl+U) adds the repair: who fixed it, the parts, the cost and the next service.",
-    "Machines still down show in red with how long they have stood still; the time keeps counting by itself.",
-    "Service due lists every machine whose next service is in the next 7 days or already past.",
-    "The downtime report (Ctrl+R) shows, month by month, how long each machine stood still, how often it broke down and what the repairs cost. A breakdown over two months counts its hours in each.",
-    "Times can be typed the easy way: 14:30 or 2:30 pm means today, also yesterday 18:00. Amounts show in Indian style (Rs 1,84,500).",
-    "Notes and history, Photos (choose or paste a picture), Copy for WhatsApp, Save for Excel, a daily backup, and keep the log on this PC or in a OneDrive, Dropbox or shared folder."
+    "How to Use (F1): some parts of the guide showed one letter on each line. Every part reads normally again."
   ],
-  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-machine-log-v1.1.0/NS-Machine-Log-Setup.exe"
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-machine-log-v1.1.1/NS-Machine-Log-Setup.exe"
 }

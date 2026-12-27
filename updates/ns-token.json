@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "date": "27 Dec 2026",
+  "notes": [
+    "Give a numbered token with one press: one button for each service (A Doctor, B Medicines ...), or Ctrl+1 to Ctrl+9. Numbers start again at 1 every day.",
+    "Call next (F9) at each counter: whoever the counter was serving is marked served and the person waiting longest is called. Again (F10), Served and Not here; a Not here token can be brought back.",
+    "The voice: a chime, then \"Token A 12, please come to Counter 2\". Choose the voice, the speed and the words, and say the calls only on the PC with the speakers.",
+    "The display for the waiting room: the number being called in big letters, every counter, who is waiting and who is next. It opens on a TV or second screen by itself; F11 makes it full screen.",
+    "A printed slip on a receipt printer (80 or 58 mm), with how many people are before.",
+    "Several PCs at once: reception, the counters and the display share one token book in a shared network folder. Two PCs never give the same number or call the same person.",
+    "Earlier days, the waiting and serving times, Save for Excel and a daily backup."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-token-v1.0.0/NS-Token-Setup.exe"
+}

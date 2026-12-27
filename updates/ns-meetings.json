@@ -1,16 +1,8 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "date": "27 Dec 2026",
   "notes": [
-    "NS Meetings has a new look: the Windows 11 style (Fluent), with the NS colours, rounded corners and clear icons on every button. On Windows 10 it uses the same look on a plain background.",
-    "NS Meetings is now a program fully of its own: it no longer runs on the NS-IT engine, so it starts faster and a fault in another program can never stop it.",
-    "Several people can use it at the same time: on one PC (each Windows user has their own copy) and on several PCs sharing one book. When two PCs save the same entry at the same moment, both changes are kept (the history says so); a copy OneDrive keeps is joined back by itself; and notes and history show who did it (user and PC).",
-    "On the left: Coming up, Last 30 days, With open actions, This year and Everything (Ctrl+1 to Ctrl+5).",
-    "Actions (Ctrl+T): who does what by when, for each meeting, with a tick when it is done. New actions can also be typed one a line when the meeting is written down.",
-    "Open actions (Ctrl+O): every action not done yet from every meeting in one list, the earliest date first, for one person or everyone; tick them off there and copy the list for WhatsApp.",
-    "Late actions show in red, in the list and in the meeting.",
-    "Copy minutes puts the whole meeting (who came, what was decided, who does what) on the clipboard, ready for WhatsApp or an e-mail.",
-    "Notes and history, Photos (the whiteboard, the signed minutes), Save for Excel with every action on its own line, a daily backup, and keep the book on this PC or in a OneDrive, Dropbox or shared folder."
+    "How to Use (F1): some parts of the guide showed one letter on each line. Every part reads normally again."
   ],
-  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-meetings-v1.1.0/NS-Meetings-Setup.exe"
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-meetings-v1.1.1/NS-Meetings-Setup.exe"
 }

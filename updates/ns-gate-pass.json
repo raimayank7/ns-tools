@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "date": "27 Dec 2026",
+  "notes": [
+    "A gate pass for every material that goes out of the gate or comes in: to or from whom, the purpose, the vehicle, who carries it and each item with its quantity. Numbers run on by themselves: GP-2026-001, GP-2026-002 and so on.",
+    "Pop-up reminders: a Windows notification even when NS Gate Pass is closed, 2 days before returnable material is due back, on the day, and 1, 7 and 30 days late. Each is shown once. More > Pop-up reminders sets the time or turns them off.",
+    "Returnable or not returnable. Returnable material (repair, job work, samples) stays in Not back yet until it has all come back, and shows in Overdue once its date has passed.",
+    "Came back (Ctrl+B): write down what came back, all of it or a part; the rest stays out.",
+    "Print (Ctrl+P): a gate copy and an office copy on one A4 sheet, with your business name at the top and places to sign.",
+    "On the left: Not back yet, Overdue, Today, This month and Everything (Ctrl+1 to Ctrl+5). At the top: going out, coming in, or both.",
+    "Several people can use it at the same time: the gate PC and the office PCs share one book in a OneDrive, Dropbox or shared folder, and each Windows user on one PC has their own copy. When two PCs save the same pass at once, both changes are kept; two passes made at the same moment never keep the same number.",
+    "Notes, what came back, the history of every change, Cancel a pass, Copy for WhatsApp, Save for Excel and a daily backup."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-gate-pass-v1.0.0/NS-Gate-Pass-Setup.exe"
+}

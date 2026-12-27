@@ -1,16 +1,8 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "date": "27 Dec 2026",
   "notes": [
-    "NS Purchase Requests has a new look: the Windows 11 style (Fluent), with the NS colours, rounded corners and clear icons on every button. On Windows 10 it uses the same look on a plain background.",
-    "NS Purchase Requests is now a program fully of its own: it no longer runs on the NS-IT engine, so it starts faster and a fault in another program can never stop it.",
-    "Several people can use it at the same time: on one PC (each Windows user has their own copy) and on several PCs sharing one book. When two PCs save the same entry at the same moment, both changes are kept (the history says so); a copy OneDrive keeps is joined back by itself; and notes and history show who did it (user and PC).",
-    "Every request gets its own number (PR-2026-001, PR-2026-002, ...).",
-    "On the left: Waiting for a decision, Approved to order, Ordered to come, Received, Rejected and Everything (Ctrl+1 to Ctrl+6).",
-    "One button for the next step (Ctrl+D): Approve or reject (a reason is needed to reject), Ordered (supplier and order no.), Received (what came). A rejected request can be asked again.",
-    "A request past its needed-by date shows in red; one needed within two days in amber.",
-    "An item asked for before fills its unit, a rough cost and its last supplier by itself.",
-    "Notes and history, Photos (the quotation, the bill), Copy for WhatsApp, Save for Excel, a daily backup, and keep the book on this PC or in a OneDrive, Dropbox or shared folder."
+    "How to Use (F1): some parts of the guide showed one letter on each line. Every part reads normally again."
   ],
-  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-purchase-requests-v1.1.0/NS-Purchase-Requests-Setup.exe"
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-purchase-requests-v1.1.1/NS-Purchase-Requests-Setup.exe"
 }

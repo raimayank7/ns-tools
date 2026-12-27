@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "date": "27 Dec 2026",
+  "notes": [
+    "The register of every digital signature (DSC) your office looks after: the holder, the client, the kind, who issued it and the day it ends.",
+    "Pop-up reminders: a Windows notification even when NS DSC Register is closed, 30, 15, 7, 3 and 1 days before a DSC ends, on its last day and once in the week after. Each is shown once. More > Pop-up reminders sets the time or turns them off.",
+    "Read from this PC (Ctrl+R): plug in a USB token and NS DSC Register reads the DSCs Windows can see (name, issuer, dates, serial number) and adds them. It only reads: it never signs anything and never asks for or keeps a token PIN.",
+    "On the left: Ending soon (the next 30 days), Ended, Out of the office, All in use and Everything (Ctrl+1 to Ctrl+5). At the top: one client or all clients.",
+    "Give or take back (Ctrl+G): note who has a token and since when; Out of the office lists every token that is not in the office.",
+    "Remind (Ctrl+W): WhatsApp opens with a reminder for the holder typed in, with the end date; you press Send there.",
+    "Several people can use it at the same time: on one PC (each Windows user has their own copy) and on several PCs sharing one register in a OneDrive, Dropbox or shared folder. When two PCs save the same DSC at once, both changes are kept.",
+    "Notes, who had the token, the history of every change, Copy for WhatsApp, Save for Excel and a daily backup."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-dsc-register-v1.0.0/NS-DSC-Register-Setup.exe"
+}

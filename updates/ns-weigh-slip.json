@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "date": "27 Dec 2026",
+  "notes": [
+    "A weigh slip for every vehicle: First weighing when it comes on the weighbridge, Second weighing when it comes back. The heavier weighing is the gross, the lighter the tare, and NS Weigh Slip works out the net.",
+    "The weight comes straight from the weighing indicator on a COM port (Take from scale, or F9), only when the scale is steady. A weight typed by hand is marked on the slip.",
+    "Scale settings show what the indicator sends, for the speed, digits back to front, and tonnes.",
+    "Slip numbers run on by themselves: WS-2026-0001 and so on. A vehicle already waiting for its second weighing cannot get a second open slip.",
+    "A question when both weighings are the same, or when a vehicle's tare is far from its last tare.",
+    "Print on A4 (a party copy and an office copy) or on an 80 mm receipt printer, with your business name.",
+    "Waiting for 2nd weighing, Today with the net weight of the day, This month, Everything; search, Save for Excel, notes and the history of every change.",
+    "Several people can use it at once: the weighbridge PC and office PCs share one book in a OneDrive, Dropbox or shared folder. When two PCs save one slip at once, both changes are kept."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-weigh-slip-v1.0.0/NS-Weigh-Slip-Setup.exe"
+}

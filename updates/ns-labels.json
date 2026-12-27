@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "date": "27 Dec 2026",
+  "notes": [
+    "Labels on A4 sticker sheets (65, 40, 24, 21, 14, 8, 4 or 2 labels a sheet) or on a label printer (38 x 25 up to 100 x 150 mm).",
+    "Type the lines of the label once; {Name}, {Price} and other columns are filled from your list for every label.",
+    "Paste from Excel: copy the rows with their heading row in Excel and press Paste from Excel. Or open a list saved as CSV.",
+    "Barcodes (Code 128) that shop scanners read, with the text under them.",
+    "Start at label: use a sheet that is already partly used. Copies of each, or a Copies column in the list.",
+    "Move right and Move down: when the printer puts the labels a little off the stickers.",
+    "Several designs (price labels, address labels, file labels), saved with their lists. Several PCs can share them in a OneDrive, Dropbox or shared folder; when two PCs change one design at once, both are kept.",
+    "A daily backup of the designs; the newest 30 are kept."
+  ],
+  "download": "https://github.com/raimayank7/ns-tools-releases/releases/download/ns-labels-v1.0.0/NS-Labels-Setup.exe"
+}
