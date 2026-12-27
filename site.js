@@ -106,9 +106,8 @@
         feat = document.querySelector('[data-slides]'), noneC = document.querySelector('[data-none-cards]'), kinds = document.getElementById('kinds'), cat = '';
     var names = {}; tabs.forEach(function (t) { names[t.dataset.cat] = t.textContent; });
     var reveal = function () {  // keep the tabs and the first results on screen
-      if (!kinds) return;
-      var hd = document.querySelector('.hd'), top = hd ? hd.getBoundingClientRect().bottom : 0, r = kinds.getBoundingClientRect();
-      if (r.top < top || r.top > window.innerHeight * 0.45) window.scrollTo(0, window.pageYOffset + r.top - top - 10);
+      // the filtered list is short and starts right under the heading: go to the top, so the category bar is never under the header
+      window.scrollTo(0, 0);
     };
     var apply = function () {
       var w = hs ? words(hs.value) : [], n = 0, filtered = !!cat || w.length > 0;
@@ -133,7 +132,7 @@
       var m = location.hash.match(/^#g-(\w+)/), q = new URLSearchParams(location.search).get('q');
       if (hs && q !== null && hs.value !== q) hs.value = q;
       pick(m ? m[1] : '');
-      if (m || q) reveal();
+      if (m || q) { reveal(); setTimeout(reveal, 0); }   // the rows' ids are row-..., so the browser does not jump by itself
     };
     tabs.forEach(function (t) {
       t.addEventListener('click', function (e) {
