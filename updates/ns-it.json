@@ -1,6 +1,6 @@
 {
-  "version": "2.11.2",
-  "date": "2026-12-23",
-  "notes": "Promote your business (under each sponsor card, in the tray menu and in Help) opens promo.niveshsahayak.in. Support us (donate) is now a separate item. Also includes everything from 2.11.1: the NS-IT icon on the taskbar, Help on every window, Report a problem, version check.",
-  "download": "https://github.com/raimayank7/ns-tools/releases/download/v2.11.2/NS-IT-Setup.zip"
+  "version": "2.12.0",
+  "date": "2026-12-27",
+  "notes": "The office registers are now separate free programs (NS Machine Log, NS Task Board, NS Complaints, NS Web Changes, NS Assets, NS Meetings, NS Visitors, NS Purchase Requests). NS-IT does one job: problems and screenshots. Registers you kept in NS-IT are safe: NS-IT saves them once as files for Excel and the tray menu > Office registers shows which program does each one.",
+  "download": "https://github.com/raimayank7/ns-tools/releases/download/v2.12.0/NS-IT-Setup.zip"
 }
