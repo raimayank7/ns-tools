@@ -1,6 +1,6 @@
 {
-    "version":  "3.0.0",
-    "date":  "2026-12-28",
-    "notes":  "A new look: every NS-IT window now has the Windows 11 style, light or dark as Windows is set, and the issue list stays readable on small screens. Your issues and where they are kept do not change. Computers with an older .NET Framework (below 4.7.2) keep the earlier look.",
-    "download":  "https://github.com/raimayank7/ns-tools/releases/download/v3.0.0/NS-IT-Setup.zip"
+    "version": "3.0.1",
+    "date": "2026-12-28",
+    "notes": "Easier to read: in the dark look How bad, Status and Logged in the issue list are clear again, the issue you pick stays readable, and the tray menu and greyed-out buttons are readable. The sponsor card shows its whole text. Your issues and where they are kept do not change.",
+    "download": "https://github.com/raimayank7/ns-tools/releases/download/v3.0.1/NS-IT-Setup.zip"
 }
