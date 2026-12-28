@@ -41,22 +41,22 @@
 
 <p>Projects group your issues, for example one per website, program or client. A fresh install has one project, <b>General</b>.</p>
 <ol class="steps">
-<li>Open <b>Projects</b>: <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>P</kbd>, or the tray menu.</li>
-<li>Type a name in <b>Project Name</b> and click <b>Add</b> (<kbd>Ctrl</kbd> <kbd>A</kbd>). Select one and use <b>Rename</b> (<kbd>F2</kbd>) or <b>Remove</b> (<kbd>Del</kbd>).</li>
-<li>With a project selected, fill in the detection rules and click <b>Save Detection Rule</b> (<kbd>Ctrl</kbd> <kbd>S</kbd>).</li>
+<li>Open <b>Projects and rules</b>: <kbd>Ctrl</kbd> <kbd>Alt</kbd> <kbd>P</kbd>, or the tray menu &rsaquo; <b>Projects and rules</b>.</li>
+<li>Type a name in <b>Project name</b> and click <b>Add</b> (<kbd>Ctrl</kbd> <kbd>A</kbd>). Select one and use <b>Rename</b> (<kbd>F2</kbd>) or <b>Remove</b> (<kbd>Del</kbd>).</li>
+<li>With a project picked, fill in its rule (<b>Page address or app</b>, <b>Words in the title or screenshot</b>) and click <b>Save rule</b> (<kbd>Ctrl</kbd> <kbd>S</kbd>).</li>
 </ol>
-<figure><img src="/img/shot-projects.webp" width="818" height="670" alt="Manage Projects and Rules window" loading="lazy"></figure>
+<figure><img src="/img/shot-projects.webp" width="700" height="566" alt="Projects and rules window" loading="lazy"></figure>
 
 <h2>Writing rules</h2>
 <p>Rules are <i>regular expressions</i>, a short pattern language. You only need two patterns:</p>
 <div class="tbl"><table>
 <thead><tr><th scope="col">Box</th><th scope="col">Example</th><th scope="col">Matches</th></tr></thead><tbody>
-<tr><td>URL / Host</td><td><code>shop\.example\.com</code></td><td>Any page on shop.example.com</td></tr>
-<tr><td>URL / Host</td><td><code>(app|admin)\.example\.com|localhost:3000</code></td><td>Two sites or a test site</td></tr>
-<tr><td>Keywords</td><td><code>\b(invoice|bill|gst)\b</code></td><td>Titles or screenshot text with any of those words</td></tr>
+<tr><td>Page address or app</td><td><code>shop\.example\.com</code></td><td>Any page on shop.example.com</td></tr>
+<tr><td>Page address or app</td><td><code>(app|admin)\.example\.com|localhost:3000</code></td><td>Two sites or a test site</td></tr>
+<tr><td>Words</td><td><code>\b(invoice|bill|gst)\b</code></td><td>Titles or screenshot text with any of those words</td></tr>
 </tbody></table></div>
 <p>Put <code>\</code> before every dot in an address. <code>|</code> means <i>or</i>. <code>\b</code> means <i>whole word</i>.</p>
-<p>Turn the automatic choice off in Settings: <b>Smart project &amp; severity automation</b>. With <b>Remember last selected project</b> on, NS-IT offers the project you used last when no rule matches.</p>
+<p>Turn the automatic choice off in Settings: <b>Guess the project and how bad it is from the page and the words</b>. With <b>Use the last project when nothing better is found</b> on, NS-IT offers the project you used last when no rule matches.</p>
 
 
 </article>
