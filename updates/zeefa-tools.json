@@ -1,7 +1,8 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "date": "28 Dec 2026",
   "notes": [
+    "With a long list of bills, only the list scrolls now: the page stays in the window, so Check and Import stay in sight.",
     "A new look: every window now has the Windows 11 style, light or dark as Windows is set. Nothing changes in how bills go into ZEEFA.",
     "GSTR-2B check: choose the period to check (From and To). Bills dated outside it are listed apart and still matched against the whole year.",
     "GSTR-2B check: a GST difference of a rupee or two is no longer called Amount differs, and a bill number typed differently is matched when the supplier, date and amounts agree.",
