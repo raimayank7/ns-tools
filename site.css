@@ -623,3 +623,20 @@ h2.cnt{margin-top:18px}
 [data-row]{scroll-margin-top:220px}
 @media (max-width:400px){.apphead .facts b{font-size:.92rem;white-space:nowrap}}
 @media (max-width:480px){main a.btn{display:flex;width:100%;justify-content:center;font-size:.9rem;padding-left:12px;padding-right:12px;text-align:center;box-sizing:border-box}}
+
+/* Visitor review 29 Dec 2026: readable contrast (WCAG AA 4.5), larger taps on the featured-banner dots */
+:root{--barsoft:#565B7E}
+:root[data-theme=dark]{--barsoft:#A9AEC9}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--barsoft:#A9AEC9}}
+.get.big{background:#175CD3}
+:root[data-theme=dark] .get.big{background:#1570EF}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .get.big{background:#1570EF}}
+.get.big.is-wa{background:#15803D}
+:root[data-theme=dark] .get:not(.big){color:#84CAFF}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .get:not(.big){color:#84CAFF}}
+.apphead .signed{color:#0F7A64}
+:root[data-theme=dark] .apphead .signed{color:#34D3B0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .apphead .signed{color:#34D3B0}}
+.dots button{position:relative}
+.dots button::after{content:"";position:absolute;inset:-18px -5px}
+@media (pointer:coarse){.dots{gap:14px}.dots button{width:11px;height:11px}.dots button[aria-current=true]{width:30px}}

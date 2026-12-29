@@ -60,6 +60,9 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && tm.open) { tm.open = false; tm.querySelector('summary').focus(); } });
   }
   function words(q) { return q.toLowerCase().split(/[^a-z0-9\u0900-\u0d7f]+/).filter(function (w) { return w.length > 1; }); }
+  // letters and digits only, so "gstr2b" finds "GSTR-2B", "wifi" finds "Wi-Fi" and "nsclip" finds "NS Clip"
+  function sq(s) { return s.toLowerCase().replace(/[^a-z0-9\u0900-\u0d7f]+/g, ''); }
+  function has(t, tc, v) { return t.indexOf(v) >= 0 || (v.length > 2 && tc.indexOf(v) >= 0); }
   // "Which tool do I need?": hide rows that do not match what is typed
   var fq = document.querySelector('[data-finder]');
   if (fq) {
@@ -67,7 +70,7 @@
     fq.addEventListener('input', function () {
       var w = words(fq.value), shown = 0;
       rows.forEach(function (r) {
-        var t = r.textContent.toLowerCase(), ok = w.every(function (x) { return t.indexOf(x) >= 0 || t.indexOf(x.replace(/s$/, '')) >= 0; });
+        var t = r.textContent.toLowerCase(), tc = sq(t), ok = w.every(function (x) { return t.indexOf(x) >= 0 || t.indexOf(x.replace(/s$/, '')) >= 0 || has(t, tc, x); });
         r.classList.toggle('finder-hide', !ok); if (ok) shown++;
       });
       if (none) none.hidden = shown > 0;
@@ -82,9 +85,10 @@
     if (pop) pop.hidden = w.length > 0;
     if (w.length) fetch('/search.json').then(function (r) { return r.json(); }).then(function (idx) {
       var hits = idx.map(function (p) {
-        var t = p.t.toLowerCase(), d = p.d.toLowerCase(), x = p.x.toLowerCase(), k = p.k.toLowerCase(), sc = 0;
+        var t = p.t.toLowerCase(), d = p.d.toLowerCase(), x = p.x.toLowerCase(), k = p.k.toLowerCase(), sc = 0,
+            tc = sq(t), dc = sq(d), xc = sq(x), kc = sq(k);
         for (var i = 0; i < w.length; i++) {
-          var v = w[i], s = (t.indexOf(v) >= 0 ? 6 : 0) + (k.indexOf(v) >= 0 ? 3 : 0) + (d.indexOf(v) >= 0 ? 3 : 0) + (x.indexOf(v) >= 0 ? 1 : 0);
+          var v = w[i], s = (has(t, tc, v) ? 6 : 0) + (has(k, kc, v) ? 3 : 0) + (has(d, dc, v) ? 3 : 0) + (has(x, xc, v) ? 1 : 0);
           if (!s) return null; sc += s;
         }
         return { p: p, s: sc };
@@ -112,7 +116,7 @@
     var apply = function () {
       var w = hs ? words(hs.value) : [], n = 0, filtered = !!cat || w.length > 0;
       cards.forEach(function (c) {
-        var ok = (!cat || c.dataset.g === cat) && w.every(function (x) { return c.dataset.s.indexOf(x) >= 0; });
+        var ok = (!cat || c.dataset.g === cat) && w.every(function (x) { return c.dataset.s.indexOf(x) >= 0 || (x.length > 2 && sq(c.dataset.s).indexOf(x) >= 0); });
         c.hidden = !ok; if (ok) n++;
       });
       if (feat) feat.hidden = filtered;
