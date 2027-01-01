@@ -1,7 +1,8 @@
 {
-  "version": "3.0.2",
+  "version": "3.0.3",
   "date": "1 Jan 2027",
   "notes": [
+    "On a small screen with large text (150 %), the ZEEFA user box is no longer cut off, and the top of the window is smaller so more bills show.",
     "Entering bills: a typed GST % of 0 stays 0 on credit notes, and rows with different dates or bill totals are no longer joined without a word.",
     "Supplier debit notes now use ZEEFA's own note types. Other was saved as Correction in Invoice before: check debit notes imported that way.",
     "GSTR-2B check: bill numbers are compared more carefully, and one ZEEFA bill no longer answers for two 2B bills.",
