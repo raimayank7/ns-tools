@@ -1,10 +1,10 @@
 {
-  "version": "1.3.1",
-  "date": "23 Dec 2026",
+  "version": "1.3.4",
+  "date": "2 Jan 2027",
   "notes": [
-    "Sponsor links read \"Promote your business\" (promo.niveshsahayak.in); \"Support us\" is only for donations.",
-    "About, Report a problem (you press Send), What's new after an update and a daily check for a new version.",
-    "The NSBiz-style HELP icon, and sharp text at 125 % and 150 % Windows scaling."
+    "If this computer's ID file cannot be read, a copy of it is kept before a new ID is made.",
+    "Keyboard shortcuts for every action, and a new icon.",
+    "Sponsor cards are now hidden with an NSBiz key from Nivesh Sahayak. If you had hidden them before, they show again."
   ],
-  "download": "https://github.com/raimayank7/ns-desktop-releases/releases/download/helper-v1.3.1/NSBiz-Helper-Setup.exe"
+  "download": "https://github.com/raimayank7/ns-desktop-releases/releases/download/helper-v1.3.4/NSBiz-Helper-Setup.exe"
 }
