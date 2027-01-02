@@ -1,10 +1,10 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "date": "2 Jan 2027",
   "notes": [
-    "If this computer's ID file cannot be read, a copy of it is kept before a new ID is made.",
-    "Keyboard shortcuts for every action, and a new icon.",
-    "Sponsor cards are now hidden with an NSBiz key from Nivesh Sahayak. If you had hidden them before, they show again."
+    "The top of the window is light now, like the other windows, so the emblem is easy to see.",
+    "The Setup shows the new NSBiz Helper picture.",
+    "From 1.3.4: sponsor cards are hidden with an NSBiz key from Nivesh Sahayak. If you had hidden them before, they show again."
   ],
-  "download": "https://github.com/raimayank7/ns-desktop-releases/releases/download/helper-v1.3.4/NSBiz-Helper-Setup.exe"
+  "download": "https://github.com/raimayank7/ns-desktop-releases/releases/download/helper-v1.3.5/NSBiz-Helper-Setup.exe"
 }
